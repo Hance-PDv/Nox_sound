@@ -14,12 +14,6 @@
   </a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/Hance-PDv/Nox_sound/releases">
-    <img src="https://img.shields.io/github/downloads/Hance-PDv/Nox_sound/total?style=for-the-badge&logo=github&logoColor=white&label=Downloads&labelColor=161B22&color=2EA3DE" alt="Total Releases Downloads" height="32" />
-  </a>
-</p>
-
 ---
 
 ## Features
@@ -70,50 +64,50 @@ Experience a refreshed color palette and updated layouts across Home, Discovery,
   <table>
     <tr>
       <td align="center" width="50%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/1NoxSound.png" width="240" alt="Home Screen" />
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/1Nox_sound.png" width="240" alt="Home" />
         <br />
         <b><sub>Home</sub></b>
       </td>
       <td align="center" width="50%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/2NoxSound.png" width="240" alt="Discovery Screen" />
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/2Nox_sound.png" width="240" alt="Full player" />
         <br />
-        <b><sub>Discovery</sub></b>
+        <b><sub>Full player</sub></b>
       </td>
     </tr>
     <tr>
       <td align="center" width="50%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/3NoxSound.png" width="240" alt="Search Screen" />
-        <br />
-        <b><sub>Search</sub></b>
-      </td>
-      <td align="center" width="50%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/4NoxSound.png" width="240" alt="Player Screen" />
-        <br />
-        <b><sub>Player</sub></b>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="50%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/5NoxSound.png" width="240" alt="Lyrics Screen" />
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/3Nox_sound.png" width="240" alt="Lyrics" />
         <br />
         <b><sub>Lyrics</sub></b>
       </td>
       <td align="center" width="50%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/6NoxSound.png" width="240" alt="Library Screen" />
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/4Nox_sound.png" width="240" alt="Library" />
         <br />
         <b><sub>Library</sub></b>
       </td>
     </tr>
     <tr>
       <td align="center" width="50%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/7NoxSound.png" width="240" alt="Download Manager Screen" />
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/5Nox_sound.png" width="240" alt="Download" />
         <br />
-        <b><sub>Download Manager</sub></b>
+        <b><sub>Download</sub></b>
       </td>
       <td align="center" width="50%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/8NoxSound.png" width="240" alt="Settings Screen" />
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/6Nox_sound.png" width="240" alt="Search" />
         <br />
-        <b><sub>Settings</sub></b>
+        <b><sub>Search</sub></b>
+      </td>
+    </tr>
+    <tr>
+      <td align="center" width="50%">
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/7Nox_sound.png" width="240" alt="Setting" />
+        <br />
+        <b><sub>Setting</sub></b>
+      </td>
+      <td align="center" width="50%">
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/8Nox_sound.png" width="240" alt="Log in" />
+        <br />
+        <b><sub>Log in</sub></b>
       </td>
     </tr>
   </table>
