@@ -23,13 +23,50 @@
 
 ## Features
 
-- **Online Streaming & Search**: Stream tracks smoothly with smart search, live suggestions, and original-version priority.
-- **Smart Offline & Cache Reuse**: Reuse streamed audio and cached artwork to save data with a dedicated Download Manager.
-- **Instant Offline Playback**: Play saved tracks with zero extra data usage, batch selection, and safe back navigation.
-- **Background & Queue Control**: Reliable background playback, quick track skipping, and flexible queue management.
-- **Real-Time Synced Lyrics**: Line-by-line synchronized lyrics that follow playback automatically and scroll smoothly.
-- **Smart Sleep Timer**: Scheduled playback stop timer for sleep or focus sessions without overnight battery drain.
-- **Favorites & Playlists**: Save favorite tracks in one tap and organize custom playlists cleanly.
+<table>
+  <tr>
+    <td>
+      <strong>Online Streaming &amp; Search</strong><br />
+      <sub>Stream tracks smoothly with smart search, live suggestions, and original-version priority.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <strong>Smart Offline &amp; Cache Reuse</strong><br />
+      <sub>Reuse streamed audio and cached artwork to save data with a dedicated Download Manager.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <strong>Instant Offline Playback</strong><br />
+      <sub>Play saved tracks with zero extra data usage, batch selection, and safe back navigation.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <strong>Background &amp; Queue Control</strong><br />
+      <sub>Reliable background playback, quick track skipping, and flexible queue management.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <strong>Real-Time Synced Lyrics</strong><br />
+      <sub>Line-by-line synchronized lyrics that follow playback automatically and scroll smoothly.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <strong>Smart Sleep Timer</strong><br />
+      <sub>Scheduled playback stop timer for sleep or focus sessions without overnight battery drain.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <strong>Favorites &amp; Playlists</strong><br />
+      <sub>Save favorite tracks in one tap and organize custom playlists cleanly.</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
