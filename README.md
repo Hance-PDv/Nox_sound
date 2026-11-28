@@ -1,12 +1,11 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/app_icon.png" width="116" alt="Nox Sound Icon" />
+  <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/app_icon.png" width="120" alt="Nox Sound Icon" />
 </p>
 
 <h1 align="center">Nox Sound</h1>
 
 <p align="center">
-  <strong>Focused Android Music Player</strong><br />
-  <sub>Smooth playback, smart cache reuse, and real-time lyrics.</sub>
+  <b>A music player built for a smooth, responsive, and focused listening experience on Android.</b>
 </p>
 
 <p align="center">
@@ -23,50 +22,43 @@
 
 ## Features
 
-<table>
-  <tr>
-    <td>
-      <strong>Online Streaming &amp; Search</strong><br />
-      <sub>Stream tracks smoothly with smart search, live suggestions, and original-version priority.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <strong>Smart Offline &amp; Cache Reuse</strong><br />
-      <sub>Reuse streamed audio and cached artwork to save data with a dedicated Download Manager.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <strong>Instant Offline Playback</strong><br />
-      <sub>Play saved tracks with zero extra data usage, batch selection, and safe back navigation.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <strong>Background &amp; Queue Control</strong><br />
-      <sub>Reliable background playback, quick track skipping, and flexible queue management.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <strong>Real-Time Synced Lyrics</strong><br />
-      <sub>Line-by-line synchronized lyrics that follow playback automatically and scroll smoothly.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <strong>Smart Sleep Timer</strong><br />
-      <sub>Scheduled playback stop timer for sleep or focus sessions without overnight battery drain.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <strong>Favorites &amp; Playlists</strong><br />
-      <sub>Save favorite tracks in one tap and organize custom playlists cleanly.</sub>
-    </td>
-  </tr>
-</table>
+### Online Streaming & Discovery
+Explore trending tracks and stream music smoothly online with smart search, live suggestions, and quick switching between streamed audio and offline files.
+
+---
+
+### Data-Smart Offline Downloads & Cache Reuse
+Save tracks for offline listening while reusing already-streamed audio and cached artwork to avoid duplicate downloads, paired with a dedicated Download Manager and stream cache controls.
+
+---
+
+### Instant Offline Playback
+Play saved offline tracks immediately with zero extra data usage, even after clearing streaming cache, with multi-select batch deletion and safe back-button handling.
+
+---
+
+### Background Playback & Queue Control
+Keep audio running reliably in the background while using other apps, with responsive playback controls, quick track skipping, and flexible queue management for uninterrupted listening.
+
+---
+
+### Real-Time Synced Lyrics
+Follow every song line by line with time-synchronized lyrics that track your playback position automatically and scroll smoothly as the music plays.
+
+---
+
+### Smart Sleep Timer
+Set a custom countdown timer before sleep or focus sessions so playback stops cleanly on schedule without draining battery overnight.
+
+---
+
+### Favorites & Custom Playlists
+Save tracks you love with a single tap and build custom playlists tailored to different moods, sessions, or artists with easy organization.
+
+---
+
+### Redesigned Dark Interface
+Experience a refreshed color palette and updated layouts across Home, Discovery, Search, and Settings for clearer hierarchy, frosted glass accents, and smoother everyday navigation.
 
 ---
 
@@ -78,55 +70,49 @@
       <td align="center" width="50%">
         <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/1Nox_Sound.png" width="240" alt="Home" />
         <br />
-        <strong>Home</strong>
+        <b><sub>Home</sub></b>
       </td>
       <td align="center" width="50%">
         <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/2Nox_Sound.png" width="240" alt="Full player" />
         <br />
-        <strong>Full player</strong>
+        <b><sub>Full player</sub></b>
       </td>
     </tr>
     <tr>
       <td align="center" width="50%">
         <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/3Nox_Sound.png" width="240" alt="Lyrics" />
         <br />
-        <strong>Lyrics</strong>
+        <b><sub>Lyrics</sub></b>
       </td>
       <td align="center" width="50%">
         <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/4Nox_Sound.png" width="240" alt="Library" />
         <br />
-        <strong>Library</strong>
+        <b><sub>Library</sub></b>
       </td>
     </tr>
     <tr>
       <td align="center" width="50%">
         <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/5Nox_Sound.png" width="240" alt="Download" />
         <br />
-        <strong>Download</strong>
+        <b><sub>Download</sub></b>
       </td>
       <td align="center" width="50%">
         <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/6Nox_Sound.png" width="240" alt="Search" />
         <br />
-        <strong>Search</strong>
+        <b><sub>Search</sub></b>
       </td>
     </tr>
     <tr>
       <td align="center" width="50%">
         <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/7Nox_Sound.png" width="240" alt="Setting" />
         <br />
-        <strong>Setting</strong>
+        <b><sub>Setting</sub></b>
       </td>
       <td align="center" width="50%">
         <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/8Nox_Sound.png" width="240" alt="Log in" />
         <br />
-        <strong>Log in</strong>
+        <b><sub>Log in</sub></b>
       </td>
     </tr>
   </table>
 </div>
-
----
-
-<p align="center">
-  <sub><strong>Nox Sound</strong> &middot; <strong>Hance-PDv</strong></sub>
-</p>
