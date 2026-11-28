@@ -5,11 +5,8 @@
 <h1 align="center">Nox Sound</h1>
 
 <p align="center">
-  <b>A music player built for a smooth, responsive, and focused listening experience on Android.</b>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/NOX%20SOUND-ANDROID%20AUDIO-60A5FA?style=for-the-badge&labelColor=12141D&color=2563EB" alt="Nox Sound Android Audio" />
+  <b>Music, crafted for a better listening experience.</b><br />
+  <sub>Listen. Discover. Enjoy.</sub>
 </p>
 
 <p align="center">
@@ -54,11 +51,6 @@ Set a custom countdown timer before sleep or focus sessions so playback stops cl
 
 ### Favorites & Custom Playlists
 Save tracks you love with a single tap and build custom playlists tailored to different moods, sessions, or artists with easy organization.
-
----
-
-### Redesigned Dark Interface
-Experience a refreshed color palette and updated layouts across Home, Discovery, Search, and Settings for clearer hierarchy, frosted glass accents, and smoother everyday navigation.
 
 ---
 
