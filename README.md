@@ -19,38 +19,43 @@
 
 ## Features
 
+### YouTube Music Account Sync
+Sign in with your YouTube Music account to sync your songs, playlists, and library seamlessly.
+
+---
+
 ### Online Streaming & Discovery
-Explore trending tracks and stream music smoothly online with smart search, live suggestions, and quick switching between streamed audio and offline files.
+Explore trending tracks and stream smoothly online with smart search, live suggestions, and quick switching to offline files.
 
 ---
 
 ### Data-Smart Offline Downloads & Cache Reuse
-Save tracks for offline listening while reusing already-streamed audio and cached artwork to avoid duplicate downloads, paired with a dedicated Download Manager and stream cache controls.
+Save tracks offline while reusing cached audio and artwork to avoid duplicate downloads, backed by a dedicated Download Manager and cache controls.
 
 ---
 
 ### Instant Offline Playback
-Play saved offline tracks immediately with zero extra data usage, even after clearing streaming cache, with multi-select batch deletion and safe back-button handling.
+Play saved tracks immediately with zero extra data usage, even after clearing stream cache, with batch deletion and safe back navigation.
 
 ---
 
 ### Background Playback & Queue Control
-Keep audio running reliably in the background while using other apps, with responsive playback controls, quick track skipping, and flexible queue management for uninterrupted listening.
+Keep music playing reliably in the background with responsive controls, quick skips, and flexible queue management.
 
 ---
 
 ### Real-Time Synced Lyrics
-Follow every song line by line with time-synchronized lyrics that track your playback position automatically and scroll smoothly as the music plays.
+Follow every line with time-synchronized lyrics that scroll smoothly alongside your playback position.
 
 ---
 
 ### Smart Sleep Timer
-Set a custom countdown timer before sleep or focus sessions so playback stops cleanly on schedule without draining battery overnight.
+Set a custom countdown timer before sleep or focus sessions so playback stops automatically without draining battery.
 
 ---
 
 ### Favorites & Custom Playlists
-Save tracks you love with a single tap and build custom playlists tailored to different moods, sessions, or artists with easy organization.
+Save favorite tracks with one tap and organize custom playlists for any mood, session, or artist.
 
 ---
 
