@@ -30,7 +30,7 @@ Look up songs, artists, and albums with faster responses, sharper matching, and 
 ---
 
 ### Smart Downloads
-Save your favorite tracks for offline listening later, and save them to your files with Nox to restore after uninstalling or switching devices.
+Save your favorite tracks with Nox to listen later without an internet connection.
 
 ---
 
