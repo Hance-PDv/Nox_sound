@@ -20,7 +20,7 @@
 ## Features
 
 ### YouTube Music Sync
-Sign in with your YouTube Music account to access saved tracks, playlists, and library items in one place.
+Sign in with your YouTube Music account for quick access to your music library and syncing your favorite songs.
 
 ---
 
@@ -30,7 +30,7 @@ Look up songs, artists, and albums with faster responses, sharper matching, and 
 ---
 
 ### Smart Downloads
-Save tracks while reusing cached audio and artwork to avoid duplicate downloads, with a dedicated Download Manager.
+Save your favorite tracks for offline listening later, and save them to your files with Nox to restore after uninstalling or switching devices.
 
 ---
 
@@ -51,16 +51,6 @@ Switch the now-playing screen between **Nox Player** and **Apple Player** to mat
 
 ### Background Playback
 Keep audio playing in the background with notification controls, track skipping, and queue management.
-
----
-
-### Synced Lyrics
-Follow time-synced lyrics line by line as playback progresses.
-
----
-
-### Sleep Timer
-Set a countdown before sleep or focus sessions to stop playback automatically.
 
 ---
 
