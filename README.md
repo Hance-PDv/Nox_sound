@@ -24,33 +24,33 @@ Connect your YouTube Music account to access your saved tracks, playlists, and l
 
 ---
 
-### Search & Discovery
-Search across tracks, explore trending music, get live suggestions, and switch smoothly between online streams and saved files.
+### Fast & Accurate Search
+Find songs, artists, and albums quickly with sharper matching, live suggestions, and smooth switching between online streams and saved files.
 
 ---
 
-### Smart Downloads & Cache
-Download tracks while reusing cached audio and artwork to avoid duplicate downloads, managed through a dedicated Download Manager and cache controls.
+### Smart Downloads & Encrypted Backups
+Download tracks while reusing cached audio and artwork, back up your library into a single encrypted `.noxbak` file in `Music/Nox Sound`, and manage everything from a dedicated Download Manager.
+
+---
+
+### NoxVault Encrypted Storage
+Protects your personal data, preferences, and active session with fast, encrypted local storage.
+
+---
+
+### Customizable Full Player
+Personalize your now-playing screen by switching between two distinct layouts: **Nox Player** and **Apple Player**.
 
 ---
 
 ### Background Playback & Queue
-Keep audio playing reliably in the background with quick controls, track skipping, and flexible queue management.
+Keep music playing reliably in the background with quick controls, track skipping, and flexible queue management.
 
 ---
 
-### Synced Lyrics
-Follow time-synced lyrics line by line as they scroll smoothly with playback.
-
----
-
-### Sleep Timer
-Set a countdown timer before sleep or focus sessions so playback stops automatically.
-
----
-
-### Custom Playlists
-Create and organize custom playlists for any mood, session, or artist.
+### Customize Your Local Playlists
+Play local audio files stored on your device, organize them into custom playlists, and delete unwanted tracks directly inside the app.
 
 ---
 
@@ -59,51 +59,54 @@ Create and organize custom playlists for any mood, session, or artist.
 <div align="center">
   <table>
     <tr>
-      <td align="center" width="50%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/1Nox_Sound.png" width="240" alt="Home" />
+      <td align="center" width="33.33%">
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/1NoxSound.png" width="220" alt="Home" />
         <br />
         <b><sub>Home</sub></b>
       </td>
-      <td align="center" width="50%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/2Nox_Sound.png" width="240" alt="Full player" />
+      <td align="center" width="33.33%">
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/2NoxSound.png" width="220" alt="Nox player" />
         <br />
-        <b><sub>Full player</sub></b>
+        <b><sub>Nox player</sub></b>
+      </td>
+      <td align="center" width="33.33%">
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/3NoxSound.png" width="220" alt="Apple player" />
+        <br />
+        <b><sub>Apple player</sub></b>
       </td>
     </tr>
     <tr>
-      <td align="center" width="50%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/3Nox_Sound.png" width="240" alt="Lyrics" />
+      <td align="center" width="33.33%">
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/4NoxSound.png" width="220" alt="Lyrics" />
         <br />
         <b><sub>Lyrics</sub></b>
       </td>
-      <td align="center" width="50%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/4Nox_Sound.png" width="240" alt="Library" />
+      <td align="center" width="33.33%">
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/5NoxSound.png" width="220" alt="Library" />
         <br />
         <b><sub>Library</sub></b>
       </td>
-    </tr>
-    <tr>
-      <td align="center" width="50%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/5Nox_Sound.png" width="240" alt="Download" />
-        <br />
-        <b><sub>Download</sub></b>
-      </td>
-      <td align="center" width="50%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/6Nox_Sound.png" width="240" alt="Search" />
+      <td align="center" width="33.33%">
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/6NoxSound.png" width="220" alt="Search" />
         <br />
         <b><sub>Search</sub></b>
       </td>
     </tr>
     <tr>
-      <td align="center" width="50%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/7Nox_Sound.png" width="240" alt="Setting" />
+      <td align="center" width="33.33%">
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/7NoxSound.png" width="220" alt="Download" />
+        <br />
+        <b><sub>Download</sub></b>
+      </td>
+      <td align="center" width="33.33%">
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/8NoxSound.png" width="220" alt="Setting" />
         <br />
         <b><sub>Setting</sub></b>
       </td>
-      <td align="center" width="50%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/8Nox_Sound.png" width="240" alt="Log in" />
+      <td align="center" width="33.33%">
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/9NoxSound.png" width="220" alt="Sign in" />
         <br />
-        <b><sub>Log in</sub></b>
+        <b><sub>Sign in</sub></b>
       </td>
     </tr>
   </table>
