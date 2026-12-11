@@ -19,43 +19,38 @@
 
 ## Features
 
-### YouTube Music Account Sync
+### YouTube Music Sync
 Connect your YouTube Music account to access your saved tracks, playlists, and library in one place.
 
 ---
 
-### Online Streaming & Discovery
-Search across tracks, explore what is trending, get live search suggestions, and switch smoothly between online streams and saved files.
+### Search & Discovery
+Search across tracks, explore trending music, get live suggestions, and switch smoothly between online streams and saved files.
 
 ---
 
-### Smart Downloads & Cache Reuse
-Download tracks for saved listening while reusing cached audio and cover art to avoid redundant downloads, supported by a dedicated Download Manager and cache controls.
+### Smart Downloads & Cache
+Download tracks while reusing cached audio and artwork to avoid duplicate downloads, managed through a dedicated Download Manager and cache controls.
 
 ---
 
-### Saved Tracks & Instant Playback
-Play downloaded and local tracks right away without extra network usage, even after clearing stream cache, with batch deletion and smooth navigation.
+### Background Playback & Queue
+Keep audio playing reliably in the background with quick controls, track skipping, and flexible queue management.
 
 ---
 
-### Background Playback & Queue Control
-Keep playback running reliably in the background with quick controls, track skipping, and flexible queue management.
+### Synced Lyrics
+Follow time-synced lyrics line by line as they scroll smoothly with playback.
 
 ---
 
-### Real-Time Synced Lyrics
-Follow time-synced lyrics line by line as they scroll in step with your playback.
+### Sleep Timer
+Set a countdown timer before sleep or focus sessions so playback stops automatically.
 
 ---
 
-### Smart Sleep Timer
-Set a custom countdown timer before sleep or focus sessions so playback stops automatically on schedule.
-
----
-
-### Favorites & Custom Playlists
-Bookmark favorite tracks with a tap and organize custom playlists for any mood, session, or artist.
+### Custom Playlists
+Create and organize custom playlists for any mood, session, or artist.
 
 ---
 
