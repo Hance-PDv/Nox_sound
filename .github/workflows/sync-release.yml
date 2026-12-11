@@ -3,19 +3,45 @@ name: Sync Release to Cloudflare KV
 on:
   release:
     types: [published]
+  workflow_dispatch:
 
 jobs:
   sync-to-kv:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
-      - name: Push release info to Worker
+      - name: Fetch latest published release and push to Worker
         env:
           WORKER_URL: https://nox-config.hance-pdv.workers.dev
           SYNC_TOKEN: ${{ secrets.SYNC_TOKEN }}
-          TAG_NAME: ${{ github.event.release.tag_name }}
-          RELEASE_NAME: ${{ github.event.release.name }}
-          RELEASE_BODY: ${{ github.event.release.body }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_TAG: ${{ github.event.release.tag_name }}
+          EVENT_NAME_TITLE: ${{ github.event.release.name }}
+          EVENT_BODY: ${{ github.event.release.body }}
         run: |
+          if [ "$EVENT_NAME" = "release" ]; then
+            TAG_NAME="$EVENT_TAG"
+            RELEASE_NAME="$EVENT_NAME_TITLE"
+            RELEASE_BODY="$EVENT_BODY"
+          else
+            RELEASE_JSON=$(curl --fail --silent --show-error \
+              -H "Accept: application/vnd.github+json" \
+              -H "Authorization: Bearer $GITHUB_TOKEN" \
+              "https://api.github.com/repos/$REPO/releases/latest")
+
+            TAG_NAME=$(echo "$RELEASE_JSON" | jq -r '.tag_name // empty')
+            RELEASE_NAME=$(echo "$RELEASE_JSON" | jq -r '.name // ""')
+            RELEASE_BODY=$(echo "$RELEASE_JSON" | jq -r '.body // ""')
+          fi
+
+          if [ -z "$TAG_NAME" ]; then
+            echo "No published release found."
+            exit 1
+          fi
+
           jq -n \
             --arg tag_name "$TAG_NAME" \
             --arg name "$RELEASE_NAME" \
