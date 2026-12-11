@@ -20,37 +20,52 @@
 ## Features
 
 ### YouTube Music Sync
-Connect your YouTube Music account to access your saved tracks, playlists, and library in one place.
+Sign in with your YouTube Music account to access saved tracks, playlists, and library items in one place.
 
 ---
 
-### Fast & Accurate Search
-Find songs, artists, and albums quickly with sharper matching, live suggestions, and smooth switching between online streams and saved files.
+### Search
+Look up songs, artists, and albums with faster responses, sharper matching, and live query suggestions.
 
 ---
 
-### Smart Downloads & Encrypted Backups
-Download tracks while reusing cached audio and artwork, back up your library into a single encrypted `.noxbak` file in `Music/Nox Sound`, and manage everything from a dedicated Download Manager.
+### Smart Downloads
+Save tracks while reusing cached audio and artwork to avoid duplicate downloads, with a dedicated Download Manager.
 
 ---
 
-### NoxVault Encrypted Storage
-Protects your personal data, preferences, and active session with fast, encrypted local storage.
+### Encrypted Backups
+Export saved tracks and cover art into a single `.noxbak` file in `Music/Nox Sound`, with automatic detection for restores.
 
 ---
 
-### Customizable Full Player
-Personalize your now-playing screen by switching between two distinct layouts: **Nox Player** and **Apple Player**.
+### NoxVault Storage
+Keeps personal data, preferences, and active sessions protected in encrypted local storage.
 
 ---
 
-### Background Playback & Queue
-Keep music playing reliably in the background with quick controls, track skipping, and flexible queue management.
+### Full Player Layouts
+Switch the now-playing screen between **Nox Player** and **Apple Player** to match your visual preference.
 
 ---
 
-### Customize Your Local Playlists
-Play local audio files stored on your device, organize them into custom playlists, and delete unwanted tracks directly inside the app.
+### Background Playback
+Keep audio playing in the background with notification controls, track skipping, and queue management.
+
+---
+
+### Synced Lyrics
+Follow time-synced lyrics line by line as playback progresses.
+
+---
+
+### Sleep Timer
+Set a countdown before sleep or focus sessions to stop playback automatically.
+
+---
+
+### Local Playlists
+Play local audio files from your device, organize custom playlists, and remove unwanted files inside the app.
 
 ---
 
