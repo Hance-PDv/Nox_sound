@@ -1,0 +1,33 @@
+name: Sync Release to Cloudflare KV
+
+on:
+  release:
+    types: [published]
+
+jobs:
+  sync-to-kv:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Push release info to Worker
+        env:
+          WORKER_URL: https://nox-config.hance-pdv.workers.dev
+          SYNC_TOKEN: ${{ secrets.SYNC_TOKEN }}
+          TAG_NAME: ${{ github.event.release.tag_name }}
+          RELEASE_NAME: ${{ github.event.release.name }}
+          RELEASE_BODY: ${{ github.event.release.body }}
+        run: |
+          jq -n \
+            --arg tag_name "$TAG_NAME" \
+            --arg name "$RELEASE_NAME" \
+            --arg body "$RELEASE_BODY" \
+            '{
+              tag_name: $tag_name,
+              name: $name,
+              body: $body
+            }' > payload.json
+
+          curl --fail --silent --show-error \
+            -X POST "$WORKER_URL" \
+            -H "Content-Type: application/json" \
+            -H "Authorization: Bearer $SYNC_TOKEN" \
+            --data-binary @payload.json
