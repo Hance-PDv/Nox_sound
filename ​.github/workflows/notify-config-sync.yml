@@ -3,6 +3,7 @@ name: Notify config.json sync on release
 on:
   release:
     types: [published]
+  workflow_dispatch:
 
 jobs:
   dispatch-to-pages:
