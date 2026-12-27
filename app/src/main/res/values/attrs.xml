@@ -1,0 +1,5 @@
+<resources>
+    <attr name="luminaPrimary" format="color|reference" />
+    <attr name="luminaSecondary" format="color|reference" />
+    <attr name="luminaOnPrimary" format="color|reference" />
+</resources>

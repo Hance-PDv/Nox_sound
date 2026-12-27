@@ -1,11 +1,27 @@
 <resources>
     <style name="AppTheme" parent="Theme.Material3.DayNight.NoActionBar">
-        <item name="colorPrimary">@color/colorPrimary</item>
-        <item name="colorOnPrimary">@android:color/white</item>
-        <item name="colorSecondary">?attr/colorPrimary</item>
-        <item name="colorOnSecondary">@android:color/white</item>
-        <item name="colorSurface">@android:color/black</item>
-        <item name="colorOnSurface">@android:color/white</item>
+        <item name="luminaPrimary">@color/lumina_primary</item>
+        <item name="luminaSecondary">@color/lumina_secondary</item>
+        <item name="luminaOnPrimary">@color/lumina_on_primary</item>
+
+        <item name="colorPrimary">@color/lumina_primary</item>
+        <item name="colorOnPrimary">@color/lumina_on_primary</item>
+        <item name="colorSecondary">@color/lumina_secondary</item>
+        <item name="colorOnSecondary">@color/lumina_on_primary</item>
+
+        <item name="android:windowBackground">@color/lumina_bg</item>
+        <item name="colorSurface">@color/lumina_bg</item>
+        <item name="colorOnSurface">@color/lumina_text_primary</item>
+        <item name="colorSurfaceVariant">@color/lumina_card</item>
+        <item name="colorOnSurfaceVariant">@color/lumina_text_secondary</item>
+
+        <item name="colorOutline">@color/lumina_primary</item>
+        <item name="colorOutlineVariant">@color/lumina_stroke</item>
+        <item name="colorControlHighlight">@color/colorControlHighlight</item>
+        <item name="colorControlNormal">@color/colorControlNormal</item>
+
+        <item name="android:statusBarColor">@color/lumina_bg</item>
+        <item name="android:navigationBarColor">@color/lumina_bg</item>
     </style>
 
     <style name="AppTheme.FullScreen" parent="AppTheme">
@@ -13,11 +29,9 @@
         <item name="android:windowContentOverlay">@null</item>
     </style>
 
-    <style name="AppTheme.AppBarOverlay" parent="ThemeOverlay.Material3.Dark.ActionBar">
-    </style>
+    <style name="AppTheme.AppBarOverlay" parent="ThemeOverlay.Material3.Dark.ActionBar" />
 
-    <style name="AppTheme.PopupOverlay" parent="ThemeOverlay.Material3.Light">
-    </style>
+    <style name="AppTheme.PopupOverlay" parent="ThemeOverlay.Material3.Light" />
 
     <style name="AppTheme.DebugActivity" parent="AppTheme">
         <item name="windowActionBar">true</item>

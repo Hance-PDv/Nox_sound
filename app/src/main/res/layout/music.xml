@@ -9,6 +9,7 @@
 		android:id="@+id/linearm"
 		android:layout_width="match_parent"
 		android:layout_height="wrap_content"
+		android:background="?attr/selectableItemBackground"
 		android:gravity="center_vertical"
 		android:orientation="horizontal"
 		android:paddingHorizontal="12dp"
@@ -17,7 +18,7 @@
 			android:id="@+id/cardview2"
 			android:layout_width="52dp"
 			android:layout_height="52dp"
-			app:cardBackgroundColor="?attr/colorSurfaceVariant"
+			app:cardBackgroundColor="@color/lumina_card"
 			app:cardCornerRadius="12dp"
 			app:cardElevation="0dp"
 			app:cardMaxElevation="0dp"
@@ -56,7 +57,6 @@
 				android:text="Artist Name"
 				android:textSize="12sp"
 				android:singleLine="true"
-				android:alpha="0.7"
 				android:ellipsize="end"
 				android:focusable="false" />
 		</LinearLayout>

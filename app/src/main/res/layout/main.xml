@@ -2,9 +2,16 @@
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
+	android:id="@+id/root_splash_frame"
 	android:layout_width="match_parent"
 	android:layout_height="match_parent"
-	android:background="?attr/colorSurface">
+	android:background="@color/lumina_bg">
+	<View
+		android:id="@+id/canvas_ambient_bg"
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		android:clickable="false"
+		android:focusable="false" />
 	<LinearLayout
 		android:id="@+id/splash_content_container"
 		android:layout_width="match_parent"
@@ -12,91 +19,71 @@
 		android:gravity="center_horizontal|center_vertical"
 		android:orientation="vertical"
 		android:visibility="visible">
-		<LinearLayout
-			android:id="@+id/linear34"
+		<FrameLayout
+			android:id="@+id/frame_layout10"
 			android:layout_width="match_parent"
 			android:layout_height="0dp"
-			android:gravity="center_horizontal|center_vertical"
-			android:orientation="vertical"
 			android:layout_weight="1"
 			android:paddingHorizontal="24dp">
-			<RelativeLayout
-				android:id="@+id/frame_layout35"
-				android:layout_width="match_parent"
-				android:layout_height="match_parent"
-				android:gravity="center_horizontal|center_vertical">
-				<ImageView
-					android:id="@+id/txt_m"
-					android:layout_width="120dp"
-					android:layout_height="120dp"
-					android:src="@drawable/default_music_image"
-					android:scaleType="fitCenter"
-					app:tint="?attr/colorPrimary"
-					android:layout_centerInParent="true" />
-				<LinearLayout
-					android:id="@+id/full_name_container"
-					android:layout_width="wrap_content"
-					android:layout_height="wrap_content"
-					android:gravity="center_vertical"
-					android:orientation="horizontal"
-					android:alpha="0"
-					android:layout_centerInParent="true">
-					<TextView
-						android:id="@+id/textview8"
-						android:layout_width="wrap_content"
-						android:layout_height="wrap_content"
-						android:text="L"
-						android:textSize="58sp"
-						android:textStyle="bold"
-						android:includeFontPadding="false"
-						android:letterSpacing="0.05" />
-					<TextView
-						android:id="@+id/txt_flow"
-						android:layout_width="wrap_content"
-						android:layout_height="wrap_content"
-						android:text="umina"
-						android:textSize="58sp"
-						android:textStyle="bold"
-						android:includeFontPadding="false"
-						android:letterSpacing="0.05" />
-				</LinearLayout>
-			</RelativeLayout>
-			<TextView
-				android:id="@+id/txt_subtitle"
+			<ImageView
+				android:id="@+id/txt_m"
+				android:layout_width="110dp"
+				android:layout_height="110dp"
+				android:src="@drawable/default_music_image"
+				android:scaleType="fitCenter"
+				android:layout_gravity="center_horizontal|center_vertical"
+				app:tint="?attr/luminaPrimary" />
+			<LinearLayout
+				android:id="@+id/full_name_container"
 				android:layout_width="wrap_content"
 				android:layout_height="wrap_content"
-				android:layout_marginBottom="24dp"
-				android:gravity="center_horizontal|center_vertical"
-				android:text="P L A Y   Y O U R   W A Y"
-				android:textSize="11sp"
-				android:letterSpacing="0.25" />
-		</LinearLayout>
+				android:gravity="center_vertical"
+				android:orientation="horizontal"
+				android:layout_gravity="center_horizontal|center_vertical"
+				android:alpha="0"
+				android:visibility="gone">
+				<TextView
+					android:id="@+id/textview8"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="N"
+					android:textSize="54sp"
+					android:textStyle="bold"
+					android:includeFontPadding="false"
+					android:letterSpacing="0.04" />
+				<TextView
+					android:id="@+id/txt_flow"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="OX"
+					android:textSize="54sp"
+					android:textStyle="bold"
+					android:includeFontPadding="false"
+					android:letterSpacing="0.04" />
+			</LinearLayout>
+		</FrameLayout>
 		<LinearLayout
 			android:id="@+id/bottom_container"
 			android:layout_width="wrap_content"
 			android:layout_height="wrap_content"
-			android:layout_marginBottom="40dp"
+			android:layout_marginBottom="36dp"
 			android:gravity="center_horizontal|center_vertical"
 			android:orientation="vertical">
-			<ProgressBar
+			<View
 				android:id="@+id/lottie_loading"
-				android:layout_width="36dp"
-				android:layout_height="36dp"
-				android:indeterminate="true"
-				style="?android:progressBarStyle"
-				android:indeterminateTint="?attr/colorPrimary" />
+				android:layout_width="38dp"
+				android:layout_height="38dp" />
 			<LinearLayout
-				android:id="@+id/linear36"
+				android:id="@+id/linear11"
 				android:layout_width="wrap_content"
 				android:layout_height="wrap_content"
-				android:layout_marginTop="16dp"
+				android:layout_marginTop="14dp"
 				android:gravity="center_horizontal|center_vertical"
 				android:orientation="horizontal">
 				<TextView
 					android:id="@+id/txt_version"
 					android:layout_width="wrap_content"
 					android:layout_height="wrap_content"
-					android:text="v1.0"
 					android:textSize="11sp"
 					android:textStyle="bold" />
 				<TextView
@@ -109,7 +96,7 @@
 					android:id="@+id/textview1"
 					android:layout_width="wrap_content"
 					android:layout_height="wrap_content"
-					android:text="by\\\\\@x_hance"
+					android:text="by Hance-PDv"
 					android:textSize="11sp" />
 			</LinearLayout>
 		</LinearLayout>
@@ -118,80 +105,155 @@
 		android:id="@+id/maintenance_container"
 		android:layout_width="match_parent"
 		android:layout_height="match_parent"
+		android:paddingTop="28dp"
+		android:paddingBottom="24dp"
 		android:gravity="center_horizontal"
 		android:orientation="vertical"
-		android:paddingHorizontal="32dp"
+		android:paddingHorizontal="24dp"
+		android:focusable="true"
 		android:visibility="gone"
-		tools:visibility="visible">
-		<LinearLayout
-			android:id="@+id/linear6"
-			android:layout_width="match_parent"
+		tools:visibility="gone">
+		<View
+			android:id="@+id/maint_spacer_top"
+			android:layout_width="0dp"
 			android:layout_height="0dp"
-			android:gravity="center_horizontal|center_vertical"
-			android:orientation="vertical"
-			android:layout_weight="1">
+			android:layout_weight="0.45" />
+		<FrameLayout
+			android:id="@+id/update_hero_stage"
+			android:layout_width="144dp"
+			android:layout_height="144dp"
+			android:layout_marginTop="12dp"
+			android:layout_marginBottom="14dp">
 			<FrameLayout
 				android:id="@+id/maint_icon_wrapper"
-				android:layout_width="104dp"
-				android:layout_height="104dp"
-				android:layout_marginBottom="28dp"
-				android:padding="14dp"
-				android:background="@drawable/bg_glass_card">
+				android:layout_width="80dp"
+				android:layout_height="80dp"
+				android:padding="13dp"
+				android:background="@drawable/bg_lumina_card"
+				android:layout_gravity="center_horizontal|center_vertical">
 				<ImageView
 					android:id="@+id/img_maintenance"
 					android:layout_width="match_parent"
 					android:layout_height="match_parent"
 					android:src="@drawable/default_music_image"
 					android:scaleType="fitCenter"
-					app:tint="?attr/colorPrimary" />
+					app:tint="?attr/luminaPrimary" />
 			</FrameLayout>
+		</FrameLayout>
+		<TextView
+			android:id="@+id/txt_update_badge"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_marginBottom="10dp"
+			android:background="@drawable/bg_lumina_card"
+			android:text="NEW RELEASE"
+			android:textSize="11sp"
+			android:textStyle="bold"
+			android:paddingHorizontal="12dp"
+			android:paddingVertical="4dp"
+			android:letterSpacing="0.08" />
+		<LinearLayout
+			android:id="@+id/layout_maint_title_row"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:gravity="center_vertical"
+			android:orientation="horizontal">
 			<TextView
 				android:id="@+id/txt_maint_title"
 				android:layout_width="wrap_content"
 				android:layout_height="wrap_content"
 				android:gravity="center_horizontal|center_vertical"
 				android:text="New Update Available"
-				android:textSize="25sp"
+				android:textSize="21sp"
 				android:textStyle="bold"
+				android:maxLines="2"
+				android:ellipsize="end"
 				android:letterSpacing="0.02" />
 			<TextView
-				android:id="@+id/txt_maint_message"
+				android:id="@+id/txt_maint_version"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:background="@drawable/bg_lumina_card"
+				android:textSize="12sp"
+				android:textStyle="bold"
+				android:layout_marginStart="8dp"
+				android:paddingHorizontal="10dp"
+				android:paddingVertical="4dp" />
+		</LinearLayout>
+		<LinearLayout
+			android:id="@+id/update_notes_card"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:layout_marginTop="16dp"
+			android:layout_marginBottom="16dp"
+			android:background="@drawable/bg_lumina_card"
+			android:orientation="vertical"
+			android:paddingHorizontal="18dp"
+			android:paddingVertical="14dp">
+			<TextView
+				android:id="@+id/txt_whats_new_label"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_marginBottom="8dp"
+				android:text="WHAT'S NEW"
+				android:textSize="11sp"
+				android:textStyle="bold"
+				android:letterSpacing="0.06" />
+			<ScrollView
+				android:id="@+id/vscroll2"
 				android:layout_width="match_parent"
 				android:layout_height="wrap_content"
-				android:layout_marginTop="12dp"
-				android:gravity="center_horizontal|center_vertical"
-				android:text="A new version of MFlow is available with improvements and fixes. Update now to get the best experience."
-				android:textSize="14sp"
-				android:lineSpacingExtra="4dp" />
+				android:fadeScrollbars="false"
+				android:fadingEdgeLength="18dp"
+				android:overScrollMode="ifContentScrolls"
+				android:requiresFadingEdge="vertical"
+				android:scrollbarSize="3dp"
+				android:scrollbarStyle="outsideOverlay"
+				android:scrollbars="vertical">
+				<TextView
+					android:id="@+id/txt_maint_message"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:text="A new version of NOX is available with improvements and fixes. Update now to get the best experience."
+					android:gravity="start"
+					android:textSize="13.5sp"
+					android:paddingEnd="8dp"
+					android:lineSpacingExtra="5dp" />
+			</ScrollView>
 		</LinearLayout>
+		<View
+			android:id="@+id/maint_spacer_bottom"
+			android:layout_width="0dp"
+			android:layout_height="0dp"
+			android:layout_weight="1" />
 		<LinearLayout
 			android:id="@+id/maint_bottom_container"
 			android:layout_width="match_parent"
 			android:layout_height="wrap_content"
-			android:layout_marginBottom="36dp"
 			android:gravity="center_horizontal|center_vertical"
 			android:orientation="vertical">
 			<FrameLayout
 				android:id="@+id/btn_maint_update"
 				android:layout_width="match_parent"
 				android:layout_height="52dp"
-				android:background="@drawable/bg_glass_button_primary"
+				android:background="@drawable/bg_lumina_btn_primary"
+				android:clipToOutline="true"
 				android:focusable="true">
 				<TextView
 					android:id="@+id/txt_btn_update"
 					android:layout_width="wrap_content"
 					android:layout_height="wrap_content"
-					android:text="UPDATE MFLOW NOW"
+					android:text="UPDATE NOX"
 					android:textSize="14sp"
 					android:textStyle="bold"
 					android:layout_gravity="center_horizontal|center_vertical"
-					android:letterSpacing="0.05" />
+					android:letterSpacing="0.06" />
 			</FrameLayout>
 			<LinearLayout
 				android:id="@+id/layout_skip_options"
 				android:layout_width="wrap_content"
 				android:layout_height="wrap_content"
-				android:layout_marginTop="12dp"
+				android:layout_marginTop="10dp"
 				android:gravity="center_vertical"
 				android:orientation="horizontal">
 				<LinearLayout
@@ -209,7 +271,7 @@
 						android:layout_height="wrap_content"
 						android:minWidth="0dp"
 						android:minHeight="0dp"
-						app:buttonTint="?attr/colorPrimary" />
+						app:buttonTint="?attr/luminaPrimary" />
 					<TextView
 						android:id="@+id/txt_dont_remind"
 						android:layout_width="wrap_content"
@@ -222,10 +284,11 @@
 					android:id="@+id/btn_maint_skip"
 					android:layout_width="wrap_content"
 					android:layout_height="wrap_content"
-					android:padding="8dp"
 					android:text="Skip for now"
 					android:textSize="13sp"
 					android:textStyle="bold"
+					android:paddingHorizontal="16dp"
+					android:paddingVertical="8dp"
 					android:layout_marginStart="14dp"
 					android:focusable="true"
 					android:visibility="gone"
@@ -235,10 +298,361 @@
 				android:id="@+id/txt_maint_footer"
 				android:layout_width="wrap_content"
 				android:layout_height="wrap_content"
-				android:layout_marginTop="14dp"
+				android:layout_marginTop="8dp"
 				android:text="Hance-PDv"
-				android:textSize="11sp"
-				android:alpha="0.6" />
+				android:textSize="11sp" />
+		</LinearLayout>
+	</LinearLayout>
+	<LinearLayout
+		android:id="@+id/onboarding_container"
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		android:orientation="vertical"
+		android:visibility="gone"
+		tools:visibility="visible">
+		<LinearLayout
+			android:id="@+id/layout_onboard_header"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:paddingTop="14dp"
+			android:paddingBottom="8dp"
+			android:gravity="center_vertical"
+			android:orientation="horizontal"
+			android:paddingHorizontal="20dp"
+			android:layoutDirection="ltr">
+			<FrameLayout
+				android:id="@+id/btn_onboard_back"
+				android:layout_width="42dp"
+				android:layout_height="42dp"
+				android:background="@drawable/bg_lumina_circle_secondary"
+				android:layout_marginEnd="12dp"
+				android:clipToOutline="true"
+				android:focusable="true"
+				android:visibility="gone">
+				<ImageView
+					android:id="@+id/imageview4"
+					android:layout_width="match_parent"
+					android:layout_height="match_parent"
+					android:padding="10dp"
+					android:src="@drawable/icon_arrow"
+					android:scaleType="fitCenter"
+					app:tint="@color/lumina_text_primary" />
+			</FrameLayout>
+			<View
+				android:id="@+id/onboard_wavy_progress"
+				android:layout_width="0dp"
+				android:layout_height="24dp"
+				android:layout_weight="1"
+				android:layout_marginEnd="14dp" />
+			<TextView
+				android:id="@+id/txt_onboard_step"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:text="1 / 2"
+				android:textSize="13sp"
+				android:textStyle="bold"
+				android:paddingHorizontal="10dp"
+				android:paddingVertical="4dp" />
+		</LinearLayout>
+		<ScrollView
+			android:id="@+id/scroll_onboard"
+			android:layout_width="match_parent"
+			android:layout_height="0dp"
+			android:layout_weight="1"
+			android:fillViewport="true"
+			android:overScrollMode="never"
+			android:scrollbars="none">
+			<LinearLayout
+				android:id="@+id/linear13"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:paddingTop="10dp"
+				android:paddingBottom="16dp"
+				android:orientation="vertical"
+				android:paddingHorizontal="22dp">
+				<View
+					android:id="@+id/onboard_hero_badge"
+					android:layout_width="78dp"
+					android:layout_height="78dp"
+					android:layout_marginTop="4dp"
+					android:layout_marginBottom="16dp" />
+				<TextView
+					android:id="@+id/txt_onboard_title"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:text="Welcome to NOX"
+					android:textSize="26sp"
+					android:textStyle="bold" />
+				<TextView
+					android:id="@+id/txt_onboard_subtitle"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:layout_marginTop="6dp"
+					android:layout_marginBottom="22dp"
+					android:text="Your sleek, high-clarity music player — stream, sync, and listen offline effortlessly."
+					android:textSize="14sp"
+					android:lineSpacingExtra="3dp" />
+				<LinearLayout
+					android:id="@+id/layout_onboard_step1"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:orientation="vertical">
+					<LinearLayout
+						android:id="@+id/card_feat_1"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:layout_marginBottom="3dp"
+						android:padding="14dp"
+						android:background="@drawable/bg_lumina_card"
+						android:gravity="center_vertical"
+						android:orientation="horizontal">
+						<View
+							android:id="@+id/icon_feat_1"
+							android:layout_width="44dp"
+							android:layout_height="44dp"
+							android:layout_marginEnd="14dp" />
+						<LinearLayout
+							android:id="@+id/linear14"
+							android:layout_width="0dp"
+							android:layout_height="wrap_content"
+							android:orientation="vertical"
+							android:layout_weight="1">
+							<TextView
+								android:id="@+id/txt_feat1_title"
+								android:layout_width="match_parent"
+								android:layout_height="wrap_content"
+								android:text="Stream &amp; Sync Library"
+								android:textSize="15sp"
+								android:textStyle="bold" />
+							<TextView
+								android:id="@+id/txt_feat1_desc"
+								android:layout_width="match_parent"
+								android:layout_height="wrap_content"
+								android:layout_marginTop="2dp"
+								android:text="Discover music online and sync your YouTube Music playlists."
+								android:textSize="12.5sp" />
+						</LinearLayout>
+					</LinearLayout>
+					<LinearLayout
+						android:id="@+id/card_feat_2"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:layout_marginBottom="3dp"
+						android:padding="14dp"
+						android:background="@drawable/bg_lumina_card"
+						android:gravity="center_vertical"
+						android:orientation="horizontal">
+						<View
+							android:id="@+id/icon_feat_2"
+							android:layout_width="44dp"
+							android:layout_height="44dp"
+							android:layout_marginEnd="14dp" />
+						<LinearLayout
+							android:id="@+id/linear15"
+							android:layout_width="0dp"
+							android:layout_height="wrap_content"
+							android:orientation="vertical"
+							android:layout_weight="1">
+							<TextView
+								android:id="@+id/txt_feat2_title"
+								android:layout_width="match_parent"
+								android:layout_height="wrap_content"
+								android:text="Offline Playback"
+								android:textSize="15sp"
+								android:textStyle="bold" />
+							<TextView
+								android:id="@+id/txt_feat2_desc"
+								android:layout_width="match_parent"
+								android:layout_height="wrap_content"
+								android:layout_marginTop="2dp"
+								android:text="Download tracks to play anytime without an internet connection, with smart cache reuse."
+								android:textSize="12.5sp" />
+						</LinearLayout>
+					</LinearLayout>
+					<LinearLayout
+						android:id="@+id/card_feat_3"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:padding="14dp"
+						android:background="@drawable/bg_lumina_card"
+						android:gravity="center_vertical"
+						android:orientation="horizontal">
+						<View
+							android:id="@+id/icon_feat_3"
+							android:layout_width="44dp"
+							android:layout_height="44dp"
+							android:layout_marginEnd="14dp" />
+						<LinearLayout
+							android:id="@+id/linear16"
+							android:layout_width="0dp"
+							android:layout_height="wrap_content"
+							android:orientation="vertical"
+							android:layout_weight="1">
+							<TextView
+								android:id="@+id/txt_feat3_title"
+								android:layout_width="match_parent"
+								android:layout_height="wrap_content"
+								android:text="Dual Player &amp; Background Play"
+								android:textSize="15sp"
+								android:textStyle="bold" />
+							<TextView
+								android:id="@+id/txt_feat3_desc"
+								android:layout_width="match_parent"
+								android:layout_height="wrap_content"
+								android:layout_marginTop="2dp"
+								android:text="Switch between Nox Classic and Apple Immersive modes with seamless background playback and a sleep timer."
+								android:textSize="12.5sp" />
+						</LinearLayout>
+					</LinearLayout>
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/layout_onboard_step2"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:orientation="vertical"
+					android:visibility="gone">
+					<LinearLayout
+						android:id="@+id/card_perm_audio"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:layout_marginBottom="3dp"
+						android:padding="16dp"
+						android:background="@drawable/bg_lumina_card"
+						android:gravity="center_vertical"
+						android:orientation="horizontal"
+						android:focusable="true">
+						<View
+							android:id="@+id/icon_perm_audio"
+							android:layout_width="44dp"
+							android:layout_height="44dp"
+							android:layout_marginEnd="14dp" />
+						<LinearLayout
+							android:id="@+id/linear17"
+							android:layout_width="0dp"
+							android:layout_height="wrap_content"
+							android:orientation="vertical"
+							android:layout_weight="1"
+							android:layout_marginEnd="8dp">
+							<TextView
+								android:id="@+id/txt_perm_audio_title"
+								android:layout_width="match_parent"
+								android:layout_height="wrap_content"
+								android:text="Audio &amp; Music Files"
+								android:textStyle="bold"
+								android:textSize="15.5sp" />
+							<TextView
+								android:id="@+id/txt_perm_audio_desc"
+								android:layout_width="match_parent"
+								android:layout_height="wrap_content"
+								android:layout_marginTop="3dp"
+								android:text="Required to scan and play local songs stored on your device."
+								android:textSize="12.5sp" />
+						</LinearLayout>
+						<TextView
+							android:id="@+id/badge_perm_audio"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							android:text="Required"
+							android:textSize="11sp"
+							android:textStyle="bold"
+							android:paddingHorizontal="10dp"
+							android:paddingVertical="4dp" />
+					</LinearLayout>
+					<LinearLayout
+						android:id="@+id/card_perm_notif"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:padding="16dp"
+						android:background="@drawable/bg_lumina_card"
+						android:gravity="center_vertical"
+						android:orientation="horizontal"
+						android:focusable="true">
+						<View
+							android:id="@+id/icon_perm_notif"
+							android:layout_width="44dp"
+							android:layout_height="44dp"
+							android:layout_marginEnd="14dp" />
+						<LinearLayout
+							android:id="@+id/linear18"
+							android:layout_width="0dp"
+							android:layout_height="wrap_content"
+							android:orientation="vertical"
+							android:layout_weight="1"
+							android:layout_marginEnd="8dp">
+							<TextView
+								android:id="@+id/txt_perm_notif_title"
+								android:layout_width="match_parent"
+								android:layout_height="wrap_content"
+								android:text="Playback Notifications"
+								android:textStyle="bold"
+								android:textSize="15.5sp" />
+							<TextView
+								android:id="@+id/txt_perm_notif_desc"
+								android:layout_width="match_parent"
+								android:layout_height="wrap_content"
+								android:layout_marginTop="3dp"
+								android:text="Show media controls, artwork, and download progress in status bar."
+								android:textSize="12.5sp" />
+						</LinearLayout>
+						<TextView
+							android:id="@+id/badge_perm_notif"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							android:text="Recommended"
+							android:textSize="11sp"
+							android:textStyle="bold"
+							android:paddingHorizontal="10dp"
+							android:paddingVertical="4dp" />
+					</LinearLayout>
+				</LinearLayout>
+			</LinearLayout>
+		</ScrollView>
+		<LinearLayout
+			android:id="@+id/layout_onboard_footer"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:paddingTop="6dp"
+			android:paddingBottom="18dp"
+			android:gravity="center_horizontal"
+			android:orientation="vertical"
+			android:paddingHorizontal="22dp">
+			<TextView
+				android:id="@+id/txt_onboard_privacy"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginBottom="12dp"
+				android:gravity="center_horizontal|center_vertical"
+				android:text="By continuing, you agree to our Privacy Policy."
+				android:textSize="12sp"
+				android:lineSpacingExtra="2dp" />
+			<FrameLayout
+				android:id="@+id/btn_onboard_primary"
+				android:layout_width="match_parent"
+				android:layout_height="52dp"
+				android:background="@drawable/bg_lumina_btn_primary"
+				android:clipToOutline="true"
+				android:focusable="true">
+				<TextView
+					android:id="@+id/txt_btn_onboard_primary"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:text="Agree &amp; Continue"
+					android:textStyle="bold"
+					android:layout_gravity="center_horizontal|center_vertical"
+					android:textSize="15.5sp" />
+			</FrameLayout>
+			<TextView
+				android:id="@+id/btn_onboard_skip_perms"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="8dp"
+				android:text="Skip for now"
+				android:textSize="13sp"
+				android:textStyle="bold"
+				android:paddingHorizontal="16dp"
+				android:paddingVertical="8dp"
+				android:visibility="gone"
+				android:focusable="true" />
 		</LinearLayout>
 	</LinearLayout>
 </FrameLayout>

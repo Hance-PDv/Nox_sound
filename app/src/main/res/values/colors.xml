@@ -1,7 +1,22 @@
 <resources>
-	<color name="colorPrimary">#69769B</color>
-	<color name="colorPrimaryDark">#69769B</color>
-	<color name="colorAccent">#69769B</color>
-	<color name="colorControlHighlight">#D9E2FF</color>
-	<color name="colorControlNormal">#69769B</color>
+    <color name="colorPrimary">#69769B</color>
+    <color name="colorPrimaryDark">#69769B</color>
+    <color name="colorAccent">#69769B</color>
+    <color name="colorControlHighlight">#D9E2FF</color>
+    <color name="colorControlNormal">#69769B</color>
+
+    <color name="lumina_primary">#2563EB</color>
+    <color name="lumina_secondary">#60A5FA</color>
+    <color name="lumina_on_primary">#FFFFFF</color>
+
+    <color name="lumina_bg">#FFFFFF</color>
+    <color name="lumina_card">#1A1C1C1E</color>
+    <color name="lumina_stroke">#1A1C1C1E</color>
+
+    <color name="lumina_card_solid">#F2F2F7</color>
+    <color name="lumina_stroke_solid">#E5E5EA</color>
+
+    <color name="lumina_text_primary">#1C1C1E</color>
+    <color name="lumina_text_secondary">#991C1C1E</color>
+    <color name="lumina_track_bg">#261C1C1E</color>
 </resources>

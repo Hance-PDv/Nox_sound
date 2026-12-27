@@ -5,14 +5,14 @@
 	android:id="@+id/root_layout"
 	android:layout_width="match_parent"
 	android:layout_height="match_parent"
-	android:background="?attr/colorSurface"
+	android:background="@color/lumina_bg"
 	android:orientation="vertical">
 	<LinearLayout
 		android:id="@+id/linearHeader"
 		android:layout_width="match_parent"
 		android:layout_height="wrap_content"
 		android:paddingTop="12dp"
-		android:paddingBottom="6dp"
+		android:paddingBottom="8dp"
 		android:gravity="center_vertical"
 		android:orientation="horizontal"
 		android:paddingHorizontal="16dp">
@@ -20,7 +20,7 @@
 			android:id="@+id/cardBack"
 			android:layout_width="44dp"
 			android:layout_height="44dp"
-			android:background="@drawable/bg_glass_button_secondary"
+			android:background="@drawable/bg_lumina_circle_secondary"
 			android:layout_marginEnd="12dp"
 			android:focusable="true">
 			<ImageView
@@ -31,66 +31,47 @@
 				android:src="@drawable/icon_arrow"
 				android:scaleType="fitCenter"
 				android:layout_gravity="center_horizontal|center_vertical"
-				app:tint="?attr/colorOnSurface" />
+				app:tint="@color/lumina_text_primary" />
 		</FrameLayout>
-		<TextView
-			android:id="@+id/txtPlaylistTitle"
+		<LinearLayout
+			android:id="@+id/linear38"
 			android:layout_width="0dp"
 			android:layout_height="wrap_content"
-			android:text="Playlist Name"
-			android:textSize="22sp"
-			android:textStyle="bold"
-			android:singleLine="true"
-			android:layout_weight="1"
-			android:ellipsize="end" />
+			android:orientation="vertical"
+			android:layout_weight="1">
+			<TextView
+				android:id="@+id/txtPlaylistTitle"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:text="Playlist Name"
+				android:textSize="21sp"
+				android:textStyle="bold"
+				android:singleLine="true"
+				android:ellipsize="end" />
+			<TextView
+				android:id="@+id/tvPlaylistTrackCount"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="2dp"
+				android:text="0 Tracks"
+				android:textSize="12sp"
+				android:singleLine="true" />
+		</LinearLayout>
 		<FrameLayout
 			android:id="@+id/btnDeletePlaylist"
-			android:layout_width="wrap_content"
-			android:layout_height="44dp"
-			android:background="@drawable/bg_glass_button_secondary"
-			android:focusable="true">
-			<LinearLayout
-				android:id="@+id/linear6"
-				android:layout_width="wrap_content"
-				android:layout_height="match_parent"
-				android:gravity="center_vertical"
-				android:orientation="horizontal"
-				android:paddingStart="4dp"
-				android:paddingEnd="4dp">
-				<ImageView
-					android:id="@+id/btn_remove_playlist"
-					android:layout_width="32dp"
-					android:layout_height="32dp"
-					android:padding="4dp"
-					android:background="@android:color/transparent"
-					android:src="@drawable/icon_remove_circle"
-					android:scaleType="fitCenter"
-					android:layout_marginStart="4dp"
-					android:layout_marginEnd="4dp"
-					app:tint="?attr/colorError"
-					android:visibility="gone"
-					android:focusable="false" />
-				<com.google.android.material.checkbox.MaterialCheckBox
-					android:id="@+id/checkboxPlaylist"
-					android:layout_width="32dp"
-					android:layout_height="32dp"
-					android:background="@android:color/transparent"
-					android:layout_marginStart="4dp"
-					android:layout_marginEnd="4dp"
-					android:visibility="gone"
-					android:focusable="false" />
-				<ImageView
-					android:id="@+id/imageview_delete"
-					android:layout_width="32dp"
-					android:layout_height="32dp"
-					android:padding="4dp"
-					android:src="@drawable/icon_delete"
-					android:scaleType="fitCenter"
-					app:tint="?attr/colorOnSurface"
-					android:layout_marginStart="4dp"
-					android:layout_marginEnd="4dp"
-					android:focusable="false" />
-			</LinearLayout>
+			android:layout_width="0dp"
+			android:layout_height="0dp"
+			android:visibility="gone">
+			<com.google.android.material.checkbox.MaterialCheckBox
+				android:id="@+id/checkboxPlaylist"
+				android:layout_width="0dp"
+				android:layout_height="0dp" />
+			<ImageView
+				android:id="@+id/imageview_delete"
+				android:layout_width="0dp"
+				android:layout_height="0dp"
+				android:src="@drawable/default_image"
+				android:scaleType="center" />
 		</FrameLayout>
 	</LinearLayout>
 	<RelativeLayout
@@ -103,6 +84,8 @@
 			android:layout_width="match_parent"
 			android:layout_height="match_parent"
 			android:fillViewport="true"
+			android:requiresFadingEdge="vertical"
+			android:fadingEdgeLength="70dp"
 			android:overScrollMode="never"
 			android:scrollbars="none">
 			<LinearLayout
@@ -112,19 +95,20 @@
 				android:paddingTop="8dp"
 				android:paddingBottom="88dp"
 				android:orientation="vertical"
-				android:paddingHorizontal="16dp">
+				android:paddingHorizontal="16dp"
+				android:clipToPadding="false">
 				<LinearLayout
 					android:id="@+id/linear20"
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
-					android:layout_marginBottom="20dp"
+					android:layout_marginBottom="16dp"
 					android:gravity="center_vertical"
 					android:orientation="horizontal">
 					<FrameLayout
 						android:id="@+id/btnPlayAll"
 						android:layout_width="0dp"
-						android:layout_height="56dp"
-						android:background="@drawable/bg_glass_button_primary"
+						android:layout_height="52dp"
+						android:background="@drawable/bg_lumina_btn_primary"
 						android:layout_weight="1"
 						android:layout_marginEnd="12dp"
 						android:focusable="true">
@@ -132,45 +116,42 @@
 							android:id="@+id/imageview7"
 							android:layout_width="match_parent"
 							android:layout_height="match_parent"
-							android:padding="12dp"
+							android:padding="10dp"
 							android:src="@drawable/icon_play"
 							android:scaleType="fitCenter"
 							android:layout_gravity="center_horizontal|center_vertical"
-							app:tint="?attr/colorOnSurface" />
+							app:tint="@color/lumina_on_primary" />
 					</FrameLayout>
 					<FrameLayout
 						android:id="@+id/btnShuffle"
-						android:layout_width="56dp"
-						android:layout_height="56dp"
-						android:background="@drawable/bg_glass_button_secondary"
+						android:layout_width="52dp"
+						android:layout_height="52dp"
+						android:background="@drawable/bg_lumina_circle_secondary"
 						android:focusable="true">
 						<ImageView
 							android:id="@+id/imageview8"
 							android:layout_width="match_parent"
 							android:layout_height="match_parent"
-							android:padding="12dp"
+							android:padding="10dp"
 							android:src="@drawable/icon_shuffle"
 							android:scaleType="fitCenter"
 							android:layout_gravity="center_horizontal|center_vertical"
-							app:tint="?attr/colorOnSurface" />
+							app:tint="@color/lumina_text_primary" />
 					</FrameLayout>
 				</LinearLayout>
-				<androidx.recyclerview.widget.RecyclerView
-					android:id="@+id/rvPlaylistSongs"
+				<LinearLayout
+					android:id="@+id/containerPlaylistSongs"
 					android:layout_width="match_parent"
 					android:layout_height="wrap_content"
-					android:nestedScrollingEnabled="false"
-					app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
-					tools:itemCount="5"
-					tools:listitem="@layout/dome" />
+					android:orientation="vertical" />
 			</LinearLayout>
 		</androidx.core.widget.NestedScrollView>
 		<FrameLayout
 			android:id="@+id/btnAddSongs"
-			android:layout_width="72dp"
+			android:layout_width="68dp"
 			android:layout_height="48dp"
 			android:layout_marginBottom="16dp"
-			android:background="@drawable/bg_glass_button_primary"
+			android:background="@drawable/bg_lumina_btn_primary"
 			android:focusable="true"
 			android:elevation="6dp"
 			android:layout_alignParentBottom="true"
@@ -179,10 +160,74 @@
 				android:id="@+id/imageview2"
 				android:layout_width="match_parent"
 				android:layout_height="match_parent"
-				android:padding="6dp"
+				android:padding="5dp"
 				android:src="@drawable/ic_add"
 				android:scaleType="fitCenter"
-				app:tint="?attr/colorOnSurface" />
+				app:tint="@color/lumina_on_primary" />
 		</FrameLayout>
+		<LinearLayout
+			android:id="@+id/floating_selection_bar"
+			android:layout_width="match_parent"
+			android:layout_height="54dp"
+			android:layout_marginLeft="16dp"
+			android:layout_marginRight="16dp"
+			android:layout_marginBottom="16dp"
+			android:paddingLeft="10dp"
+			android:paddingRight="10dp"
+			android:gravity="center_vertical"
+			android:orientation="horizontal"
+			android:visibility="gone"
+			android:layout_alignParentBottom="true">
+			<FrameLayout
+				android:id="@+id/btn_float_close"
+				android:layout_width="36dp"
+				android:layout_height="36dp"
+				android:focusable="true">
+				<ImageView
+					android:id="@+id/img_float_close"
+					android:layout_width="match_parent"
+					android:layout_height="match_parent"
+					android:padding="8dp"
+					android:src="@drawable/default_image"
+					android:scaleType="fitCenter" />
+			</FrameLayout>
+			<TextView
+				android:id="@+id/tv_float_selected_count"
+				android:layout_width="0dp"
+				android:layout_height="wrap_content"
+				android:text="1 Selected"
+				android:textSize="14sp"
+				android:textStyle="bold"
+				android:singleLine="true"
+				android:layout_weight="1"
+				android:layout_marginStart="8dp" />
+			<FrameLayout
+				android:id="@+id/btn_float_select_all"
+				android:layout_width="38dp"
+				android:layout_height="38dp"
+				android:focusable="true">
+				<ImageView
+					android:id="@+id/img_float_select_all"
+					android:layout_width="match_parent"
+					android:layout_height="match_parent"
+					android:padding="8dp"
+					android:src="@drawable/default_image"
+					android:scaleType="fitCenter" />
+			</FrameLayout>
+			<FrameLayout
+				android:id="@+id/btn_float_delete"
+				android:layout_width="38dp"
+				android:layout_height="38dp"
+				android:layout_marginStart="6dp"
+				android:focusable="true">
+				<ImageView
+					android:id="@+id/img_float_delete"
+					android:layout_width="match_parent"
+					android:layout_height="match_parent"
+					android:padding="8dp"
+					android:src="@drawable/default_image"
+					android:scaleType="fitCenter" />
+			</FrameLayout>
+		</LinearLayout>
 	</RelativeLayout>
 </LinearLayout>

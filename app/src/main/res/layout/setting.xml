@@ -1,25 +1,794 @@
-<LinearLayout
+<FrameLayout
 	xmlns:android="http://schemas.android.com/apk/res/android"
 	xmlns:app="http://schemas.android.com/apk/res-auto"
 	xmlns:tools="http://schemas.android.com/tools"
 	android:id="@+id/rootLayout"
 	android:layout_width="match_parent"
 	android:layout_height="match_parent"
-	android:background="?attr/colorSurface"
-	android:orientation="vertical">
+	android:background="@color/lumina_bg">
+	<ScrollView
+		android:id="@+id/scrollSettings"
+		android:layout_width="match_parent"
+		android:layout_height="match_parent"
+		android:clipToPadding="false"
+		android:overScrollMode="never"
+		android:scrollbars="none">
+		<LinearLayout
+			android:id="@+id/settingsContent"
+			android:layout_width="match_parent"
+			android:layout_height="wrap_content"
+			android:paddingTop="68dp"
+			android:paddingBottom="34dp"
+			android:orientation="vertical"
+			android:paddingHorizontal="16dp">
+			<View
+				android:id="@+id/viewTitleSpacer"
+				android:layout_width="match_parent"
+				android:layout_height="36dp"
+				android:layout_marginBottom="18dp" />
+			<LinearLayout
+				android:id="@+id/cardAccountMain"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:gravity="center_vertical"
+				android:orientation="horizontal"
+				android:focusable="true"
+				android:paddingHorizontal="16dp"
+				android:paddingVertical="14dp">
+				<com.google.android.material.card.MaterialCardView
+					android:id="@+id/cardAccountAvatar"
+					android:layout_width="46dp"
+					android:layout_height="46dp"
+					app:cardBackgroundColor="@android:color/transparent"
+					android:layout_marginEnd="14dp"
+					app:cardCornerRadius="23dp"
+					app:cardElevation="0dp"
+					app:strokeWidth="0dp">
+					<ImageView
+						android:id="@+id/imgAccountAvatar"
+						android:layout_width="match_parent"
+						android:layout_height="match_parent"
+						android:src="@drawable/icon_art"
+						android:scaleType="centerCrop" />
+				</com.google.android.material.card.MaterialCardView>
+				<LinearLayout
+					android:id="@+id/linear52"
+					android:layout_width="0dp"
+					android:layout_height="wrap_content"
+					android:orientation="vertical"
+					android:layout_weight="1">
+					<LinearLayout
+						android:id="@+id/linear53"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:gravity="center_vertical"
+						android:orientation="horizontal">
+						<TextView
+							android:id="@+id/txtAccountTitle"
+							android:layout_width="0dp"
+							android:layout_height="wrap_content"
+							android:text="YouTube Music"
+							android:textSize="16sp"
+							android:layout_weight="1"
+							android:ellipsize="end"
+							android:maxLines="1" />
+						<LinearLayout
+							android:id="@+id/layoutAccountSyncedPill"
+							android:layout_width="wrap_content"
+							android:layout_height="wrap_content"
+							android:gravity="center_vertical"
+							android:orientation="horizontal"
+							android:layout_marginStart="8dp"
+							android:paddingHorizontal="8dp"
+							android:paddingVertical="2.5dp"
+							android:visibility="gone">
+							<View
+								android:id="@+id/dotAccountSynced"
+								android:layout_width="6dp"
+								android:layout_height="6dp"
+								android:layout_marginEnd="5dp" />
+							<TextView
+								android:id="@+id/txtAccountSynced"
+								android:layout_width="wrap_content"
+								android:layout_height="wrap_content"
+								android:text="Synced"
+								android:textSize="10.5sp" />
+						</LinearLayout>
+					</LinearLayout>
+					<TextView
+						android:id="@+id/txtAccountSubtitle"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:layout_marginTop="2dp"
+						android:text="Sign in to sync your library"
+						android:textSize="12.5sp"
+						android:ellipsize="end"
+						android:maxLines="1" />
+				</LinearLayout>
+				<ImageView
+					android:id="@+id/imgAccountArrow"
+					android:layout_width="18dp"
+					android:layout_height="18dp"
+					android:src="@drawable/icon_arrow2"
+					android:scaleType="fitCenter"
+					android:layout_marginStart="10dp"
+					app:tint="@color/lumina_text_secondary" />
+			</LinearLayout>
+			<LinearLayout
+				android:id="@+id/layoutAccountActions"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="3dp"
+				android:orientation="horizontal"
+				android:weightSum="2"
+				android:visibility="gone">
+				<LinearLayout
+					android:id="@+id/btnYtRefresh"
+					android:layout_width="0dp"
+					android:layout_height="44dp"
+					android:gravity="center_horizontal|center_vertical"
+					android:orientation="horizontal"
+					android:layout_weight="1"
+					android:layout_marginEnd="1.5dp"
+					android:focusable="true"
+					android:paddingHorizontal="12dp">
+					<ProgressBar
+						android:id="@+id/progressRefreshAccount"
+						android:layout_width="15dp"
+						android:layout_height="15dp"
+						android:indeterminate="true"
+						style="?android:progressBarStyle"
+						android:layout_marginEnd="7dp"
+						android:visibility="gone" />
+					<ImageView
+						android:id="@+id/imgRefreshIcon"
+						android:layout_width="15dp"
+						android:layout_height="15dp"
+						android:src="@drawable/default_image"
+						android:scaleType="fitCenter"
+						android:layout_marginEnd="7dp" />
+					<TextView
+						android:id="@+id/txtYtRefresh"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="Refresh"
+						android:textSize="13sp"
+						android:ellipsize="end"
+						android:maxLines="1" />
+				</LinearLayout>
+				<LinearLayout
+					android:id="@+id/btnYtLogout"
+					android:layout_width="0dp"
+					android:layout_height="44dp"
+					android:gravity="center_horizontal|center_vertical"
+					android:orientation="horizontal"
+					android:layout_weight="1"
+					android:layout_marginStart="1.5dp"
+					android:focusable="true"
+					android:paddingHorizontal="12dp">
+					<ImageView
+						android:id="@+id/imgLogoutIcon"
+						android:layout_width="15dp"
+						android:layout_height="15dp"
+						android:src="@drawable/default_image"
+						android:scaleType="fitCenter"
+						android:layout_marginEnd="7dp" />
+					<TextView
+						android:id="@+id/txtYtLogout"
+						android:layout_width="wrap_content"
+						android:layout_height="wrap_content"
+						android:text="Sign out"
+						android:textSize="13sp"
+						android:ellipsize="end"
+						android:maxLines="1" />
+				</LinearLayout>
+			</LinearLayout>
+			<TextView
+				android:id="@+id/txtAppearanceHeader"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="22dp"
+				android:layout_marginBottom="7dp"
+				android:text="APPEARANCE"
+				android:textSize="11.5sp"
+				android:layout_marginStart="12dp"
+				android:letterSpacing="0.07" />
+			<LinearLayout
+				android:id="@+id/btnFullplayerStyle"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:gravity="center_vertical"
+				android:orientation="horizontal"
+				android:focusable="true"
+				android:minHeight="62dp"
+				android:paddingHorizontal="16dp"
+				android:paddingVertical="12dp">
+				<FrameLayout
+					android:id="@+id/badgePlayerStyle"
+					android:layout_width="38dp"
+					android:layout_height="38dp"
+					android:layout_marginEnd="14dp">
+					<ImageView
+						android:id="@+id/imgFullplayerStyleIcon"
+						android:layout_width="19dp"
+						android:layout_height="19dp"
+						android:src="@drawable/icon_animation"
+						android:scaleType="fitCenter"
+						android:layout_gravity="center_horizontal|center_vertical"
+						app:tint="@color/lumina_text_primary" />
+				</FrameLayout>
+				<LinearLayout
+					android:id="@+id/linear54"
+					android:layout_width="0dp"
+					android:layout_height="wrap_content"
+					android:orientation="vertical"
+					android:layout_weight="1"
+					android:layout_marginEnd="10dp">
+					<TextView
+						android:id="@+id/txtFullplayerStyleTitle"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:text="Fullplayer Style"
+						android:textSize="15sp" />
+					<TextView
+						android:id="@+id/txtFullplayerStyleValue"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:layout_marginTop="2dp"
+						android:text="Nox Classic"
+						android:textSize="12.5sp" />
+				</LinearLayout>
+				<ImageView
+					android:id="@+id/imgFullplayerStyleArrow"
+					android:layout_width="18dp"
+					android:layout_height="18dp"
+					android:src="@drawable/icon_arrow2"
+					android:scaleType="fitCenter"
+					app:tint="@color/lumina_text_secondary" />
+			</LinearLayout>
+			<TextView
+				android:id="@+id/txtAudioHeader"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="22dp"
+				android:layout_marginBottom="7dp"
+				android:text="AUDIO"
+				android:textSize="11.5sp"
+				android:layout_marginStart="12dp"
+				android:letterSpacing="0.07" />
+			<LinearLayout
+				android:id="@+id/btnSlowedSong"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:gravity="center_vertical"
+				android:orientation="horizontal"
+				android:focusable="true"
+				android:minHeight="62dp"
+				android:paddingHorizontal="16dp"
+				android:paddingVertical="10dp">
+				<FrameLayout
+					android:id="@+id/badgeSlowedSong"
+					android:layout_width="38dp"
+					android:layout_height="38dp"
+					android:layout_marginEnd="14dp">
+					<ImageView
+						android:id="@+id/imgSlowedIcon"
+						android:layout_width="19dp"
+						android:layout_height="19dp"
+						android:src="@drawable/icon_slow_motion"
+						android:scaleType="fitCenter"
+						android:layout_gravity="center_horizontal|center_vertical"
+						app:tint="@color/lumina_text_primary" />
+				</FrameLayout>
+				<LinearLayout
+					android:id="@+id/linear55"
+					android:layout_width="0dp"
+					android:layout_height="wrap_content"
+					android:orientation="vertical"
+					android:layout_weight="1"
+					android:layout_marginEnd="10dp">
+					<TextView
+						android:id="@+id/txtSlowedSong"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:text="Slowed Song"
+						android:textSize="15sp" />
+					<TextView
+						android:id="@+id/txtSlowedSongSub"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:layout_marginTop="2dp"
+						android:text="Lower playback speed effect"
+						android:textSize="12.5sp" />
+				</LinearLayout>
+				<com.google.android.material.materialswitch.MaterialSwitch
+					android:id="@+id/switchSlowedSong"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:textSize="12sp" />
+			</LinearLayout>
+			<LinearLayout
+				android:id="@+id/btnAudioQuality"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="3dp"
+				android:gravity="center_vertical"
+				android:orientation="horizontal"
+				android:focusable="true"
+				android:minHeight="62dp"
+				android:paddingHorizontal="16dp"
+				android:paddingVertical="10dp">
+				<FrameLayout
+					android:id="@+id/badgeAudioQuality"
+					android:layout_width="38dp"
+					android:layout_height="38dp"
+					android:layout_marginEnd="14dp">
+					<ImageView
+						android:id="@+id/imgAudioQualityIcon"
+						android:layout_width="19dp"
+						android:layout_height="19dp"
+						android:src="@drawable/icon_quality"
+						android:scaleType="fitCenter"
+						android:layout_gravity="center_horizontal|center_vertical"
+						app:tint="@color/lumina_text_primary" />
+				</FrameLayout>
+				<LinearLayout
+					android:id="@+id/linear56"
+					android:layout_width="0dp"
+					android:layout_height="wrap_content"
+					android:orientation="vertical"
+					android:layout_weight="1"
+					android:layout_marginEnd="10dp">
+					<TextView
+						android:id="@+id/txtAudioQualityTitle"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:text="Auto Audio Quality"
+						android:textSize="15sp" />
+					<TextView
+						android:id="@+id/txtAudioQualityValue"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:layout_marginTop="2dp"
+						android:text="Adapts to connection"
+						android:textSize="12.5sp" />
+				</LinearLayout>
+				<com.google.android.material.materialswitch.MaterialSwitch
+					android:id="@+id/switchAutoQuality"
+					android:layout_width="wrap_content"
+					android:layout_height="wrap_content"
+					android:textSize="12sp" />
+			</LinearLayout>
+			<FrameLayout
+				android:id="@+id/layoutQualityOptionsWrapper"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="3dp"
+				android:clipToOutline="true"
+				android:visibility="gone">
+				<LinearLayout
+					android:id="@+id/linearQualityOptions"
+					android:layout_width="match_parent"
+					android:layout_height="wrap_content"
+					android:orientation="vertical">
+					<LinearLayout
+						android:id="@+id/option48"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:gravity="center_vertical"
+						android:orientation="horizontal"
+						android:focusable="true"
+						android:paddingHorizontal="18dp"
+						android:paddingVertical="12dp">
+						<ImageView
+							android:id="@+id/iconRadio48"
+							android:layout_width="22dp"
+							android:layout_height="22dp"
+							android:src="@drawable/default_image"
+							android:scaleType="fitCenter"
+							android:layout_marginEnd="14dp" />
+						<LinearLayout
+							android:id="@+id/linear57"
+							android:layout_width="0dp"
+							android:layout_height="wrap_content"
+							android:orientation="vertical"
+							android:layout_weight="1">
+							<TextView
+								android:id="@+id/txtTitle48"
+								android:layout_width="match_parent"
+								android:layout_height="wrap_content"
+								android:text="Data Saver"
+								android:textSize="14.5sp" />
+							<TextView
+								android:id="@+id/txtSub48"
+								android:layout_width="match_parent"
+								android:layout_height="wrap_content"
+								android:layout_marginTop="1dp"
+								android:text="64 kbps • Data Saver audio quality"
+								android:textSize="12sp" />
+						</LinearLayout>
+					</LinearLayout>
+					<View
+						android:id="@+id/dividerQuality1"
+						android:layout_width="match_parent"
+						android:layout_height="1dp"
+						android:layout_marginStart="54dp"
+						android:layout_marginEnd="16dp" />
+					<LinearLayout
+						android:id="@+id/option64"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:gravity="center_vertical"
+						android:orientation="horizontal"
+						android:focusable="true"
+						android:paddingHorizontal="18dp"
+						android:paddingVertical="12dp">
+						<ImageView
+							android:id="@+id/iconRadio64"
+							android:layout_width="22dp"
+							android:layout_height="22dp"
+							android:src="@drawable/default_image"
+							android:scaleType="fitCenter"
+							android:layout_marginEnd="14dp" />
+						<LinearLayout
+							android:id="@+id/linear58"
+							android:layout_width="0dp"
+							android:layout_height="wrap_content"
+							android:orientation="vertical"
+							android:layout_weight="1">
+							<TextView
+								android:id="@+id/txtTitle64"
+								android:layout_width="match_parent"
+								android:layout_height="wrap_content"
+								android:text="Normal"
+								android:textSize="14.5sp" />
+							<TextView
+								android:id="@+id/txtSub64"
+								android:layout_width="match_parent"
+								android:layout_height="wrap_content"
+								android:layout_marginTop="1dp"
+								android:text="128 kbps • Balanced audio quality"
+								android:textSize="12sp" />
+						</LinearLayout>
+					</LinearLayout>
+					<View
+						android:id="@+id/dividerQuality2"
+						android:layout_width="match_parent"
+						android:layout_height="1dp"
+						android:layout_marginStart="54dp"
+						android:layout_marginEnd="16dp" />
+					<LinearLayout
+						android:id="@+id/option128"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:gravity="center_vertical"
+						android:orientation="horizontal"
+						android:focusable="true"
+						android:paddingHorizontal="18dp"
+						android:paddingVertical="12dp">
+						<ImageView
+							android:id="@+id/iconRadio128"
+							android:layout_width="22dp"
+							android:layout_height="22dp"
+							android:src="@drawable/default_image"
+							android:scaleType="fitCenter"
+							android:layout_marginEnd="14dp" />
+						<LinearLayout
+							android:id="@+id/linear59"
+							android:layout_width="0dp"
+							android:layout_height="wrap_content"
+							android:orientation="vertical"
+							android:layout_weight="1">
+							<TextView
+								android:id="@+id/txtTitle128"
+								android:layout_width="match_parent"
+								android:layout_height="wrap_content"
+								android:text="High"
+								android:textSize="14.5sp" />
+							<TextView
+								android:id="@+id/txtSub128"
+								android:layout_width="match_parent"
+								android:layout_height="wrap_content"
+								android:layout_marginTop="1dp"
+								android:text="160 kbps • Best sound clarity"
+								android:textSize="12sp" />
+						</LinearLayout>
+					</LinearLayout>
+				</LinearLayout>
+			</FrameLayout>
+			<TextView
+				android:id="@+id/txtAboutHeader"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="22dp"
+				android:layout_marginBottom="7dp"
+				android:text="ABOUT"
+				android:textSize="11.5sp"
+				android:layout_marginStart="12dp"
+				android:letterSpacing="0.07" />
+			<LinearLayout
+				android:id="@+id/btnCheckUpdates"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:gravity="center_vertical"
+				android:orientation="horizontal"
+				android:focusable="true"
+				android:minHeight="62dp"
+				android:paddingHorizontal="16dp"
+				android:paddingVertical="12dp">
+				<FrameLayout
+					android:id="@+id/badgeUpdates"
+					android:layout_width="38dp"
+					android:layout_height="38dp"
+					android:layout_marginEnd="14dp">
+					<ImageView
+						android:id="@+id/imgUpdatesIcon"
+						android:layout_width="19dp"
+						android:layout_height="19dp"
+						android:src="@drawable/default_image"
+						android:scaleType="fitCenter"
+						android:layout_gravity="center_horizontal|center_vertical" />
+				</FrameLayout>
+				<LinearLayout
+					android:id="@+id/linear60"
+					android:layout_width="0dp"
+					android:layout_height="wrap_content"
+					android:orientation="vertical"
+					android:layout_weight="1"
+					android:layout_marginEnd="10dp">
+					<TextView
+						android:id="@+id/txtCheckUpdates"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:text="Check for Updates"
+						android:textSize="15sp" />
+					<TextView
+						android:id="@+id/txtCheckUpdatesSub"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:layout_marginTop="2dp"
+						android:text="Installed: v1.0.0"
+						android:textSize="12.5sp" />
+				</LinearLayout>
+				<ProgressBar
+					android:id="@+id/progressCheckUpdates"
+					android:layout_width="18dp"
+					android:layout_height="18dp"
+					android:indeterminate="true"
+					style="?android:progressBarStyle"
+					android:layout_marginEnd="8dp"
+					android:visibility="gone" />
+				<ImageView
+					android:id="@+id/imgUpdatesArrow"
+					android:layout_width="18dp"
+					android:layout_height="18dp"
+					android:src="@drawable/icon_arrow2"
+					android:scaleType="fitCenter"
+					app:tint="@color/lumina_text_secondary" />
+			</LinearLayout>
+			<LinearLayout
+				android:id="@+id/btnShareApp"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="3dp"
+				android:gravity="center_vertical"
+				android:orientation="horizontal"
+				android:focusable="true"
+				android:minHeight="62dp"
+				android:paddingHorizontal="16dp"
+				android:paddingVertical="12dp">
+				<FrameLayout
+					android:id="@+id/badgeShare"
+					android:layout_width="38dp"
+					android:layout_height="38dp"
+					android:layout_marginEnd="14dp">
+					<ImageView
+						android:id="@+id/imgShareIcon"
+						android:layout_width="19dp"
+						android:layout_height="19dp"
+						android:src="@drawable/default_image"
+						android:scaleType="fitCenter"
+						android:layout_gravity="center_horizontal|center_vertical" />
+				</FrameLayout>
+				<LinearLayout
+					android:id="@+id/linear61"
+					android:layout_width="0dp"
+					android:layout_height="wrap_content"
+					android:orientation="vertical"
+					android:layout_weight="1"
+					android:layout_marginEnd="10dp">
+					<TextView
+						android:id="@+id/txtShareTitle"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:text="Share Nox Sound"
+						android:textSize="15sp" />
+					<TextView
+						android:id="@+id/txtShareSub"
+						android:layout_width="match_parent"
+						android:layout_height="wrap_content"
+						android:layout_marginTop="2dp"
+						android:text="Send the website link"
+						android:textSize="12.5sp" />
+				</LinearLayout>
+				<ImageView
+					android:id="@+id/imgShareArrow"
+					android:layout_width="18dp"
+					android:layout_height="18dp"
+					android:src="@drawable/icon_arrow2"
+					android:scaleType="fitCenter"
+					app:tint="@color/lumina_text_secondary" />
+			</LinearLayout>
+			<LinearLayout
+				android:id="@+id/btnPrivacyPolicy"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="3dp"
+				android:gravity="center_vertical"
+				android:orientation="horizontal"
+				android:focusable="true"
+				android:minHeight="58dp"
+				android:paddingHorizontal="16dp"
+				android:paddingVertical="11dp">
+				<FrameLayout
+					android:id="@+id/badgePrivacy"
+					android:layout_width="38dp"
+					android:layout_height="38dp"
+					android:layout_marginEnd="14dp">
+					<ImageView
+						android:id="@+id/imgPrivacyIcon"
+						android:layout_width="19dp"
+						android:layout_height="19dp"
+						android:src="@drawable/icon_private"
+						android:scaleType="fitCenter"
+						android:layout_gravity="center_horizontal|center_vertical"
+						app:tint="@color/lumina_text_primary" />
+				</FrameLayout>
+				<TextView
+					android:id="@+id/txtPrivacyTitle"
+					android:layout_width="0dp"
+					android:layout_height="wrap_content"
+					android:text="Privacy Policy"
+					android:textSize="15sp"
+					android:layout_weight="1"
+					android:layout_marginEnd="10dp" />
+				<ImageView
+					android:id="@+id/imgPrivacyArrow"
+					android:layout_width="18dp"
+					android:layout_height="18dp"
+					android:src="@drawable/icon_arrow2"
+					android:scaleType="fitCenter"
+					app:tint="@color/lumina_text_secondary" />
+			</LinearLayout>
+			<TextView
+				android:id="@+id/txtCommunityHeader"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="22dp"
+				android:layout_marginBottom="7dp"
+				android:text="COMMUNITY"
+				android:textSize="11.5sp"
+				android:layout_marginStart="12dp"
+				android:letterSpacing="0.07" />
+			<LinearLayout
+				android:id="@+id/btnTelegram"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:gravity="center_vertical"
+				android:orientation="horizontal"
+				android:focusable="true"
+				android:minHeight="58dp"
+				android:paddingHorizontal="16dp"
+				android:paddingVertical="11dp">
+				<FrameLayout
+					android:id="@+id/badgeTelegram"
+					android:layout_width="38dp"
+					android:layout_height="38dp"
+					android:layout_marginEnd="14dp">
+					<ImageView
+						android:id="@+id/imgTelegram"
+						android:layout_width="19dp"
+						android:layout_height="19dp"
+						android:src="@drawable/ic_telegram"
+						android:scaleType="fitCenter"
+						android:layout_gravity="center_horizontal|center_vertical"
+						app:tint="@color/lumina_text_primary" />
+				</FrameLayout>
+				<TextView
+					android:id="@+id/txtTelegram"
+					android:layout_width="0dp"
+					android:layout_height="wrap_content"
+					android:text="Telegram"
+					android:textSize="15sp"
+					android:layout_weight="1"
+					android:layout_marginEnd="10dp" />
+				<ImageView
+					android:id="@+id/imgTelegramArrow"
+					android:layout_width="18dp"
+					android:layout_height="18dp"
+					android:src="@drawable/icon_arrow2"
+					android:scaleType="fitCenter"
+					app:tint="@color/lumina_text_secondary" />
+			</LinearLayout>
+			<LinearLayout
+				android:id="@+id/btnDiscord"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="3dp"
+				android:gravity="center_vertical"
+				android:orientation="horizontal"
+				android:focusable="true"
+				android:minHeight="58dp"
+				android:paddingHorizontal="16dp"
+				android:paddingVertical="11dp">
+				<FrameLayout
+					android:id="@+id/badgeDiscord"
+					android:layout_width="38dp"
+					android:layout_height="38dp"
+					android:layout_marginEnd="14dp">
+					<ImageView
+						android:id="@+id/imgDiscord"
+						android:layout_width="19dp"
+						android:layout_height="19dp"
+						android:src="@drawable/icon_discord"
+						android:scaleType="fitCenter"
+						android:layout_gravity="center_horizontal|center_vertical"
+						app:tint="@color/lumina_text_primary" />
+				</FrameLayout>
+				<TextView
+					android:id="@+id/txtDiscord"
+					android:layout_width="0dp"
+					android:layout_height="wrap_content"
+					android:text="Discord"
+					android:textSize="15sp"
+					android:layout_weight="1"
+					android:layout_marginEnd="10dp" />
+				<ImageView
+					android:id="@+id/imgDiscordArrow"
+					android:layout_width="18dp"
+					android:layout_height="18dp"
+					android:src="@drawable/icon_arrow2"
+					android:scaleType="fitCenter"
+					app:tint="@color/lumina_text_secondary" />
+			</LinearLayout>
+			<TextView
+				android:id="@+id/txtAppVersionFooter"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="24dp"
+				android:gravity="center_horizontal|center_vertical"
+				android:text="Nox Sound • Hance PDv"
+				android:textSize="11.5sp" />
+		</LinearLayout>
+	</ScrollView>
+	<View
+		android:id="@+id/viewTopFade"
+		android:layout_width="match_parent"
+		android:layout_height="96dp"
+		android:clickable="false"
+		android:layout_gravity="top"
+		android:focusable="false" />
+	<View
+		android:id="@+id/viewBottomFade"
+		android:layout_width="match_parent"
+		android:layout_height="64dp"
+		android:clickable="false"
+		android:layout_gravity="bottom"
+		android:focusable="false" />
 	<LinearLayout
 		android:id="@+id/layoutHeader"
 		android:layout_width="match_parent"
 		android:layout_height="wrap_content"
+		android:paddingTop="10dp"
+		android:paddingBottom="8dp"
 		android:gravity="center_vertical"
 		android:orientation="horizontal"
-		android:paddingHorizontal="16dp"
-		android:paddingVertical="12dp">
+		android:layout_gravity="top"
+		android:paddingHorizontal="16dp">
 		<FrameLayout
-			android:id="@+id/cardview18"
-			android:layout_width="46dp"
-			android:layout_height="46dp"
-			android:background="@drawable/bg_glass_button_secondary"
+			android:id="@+id/btnBackContainer"
+			android:layout_width="42dp"
+			android:layout_height="42dp"
 			android:focusable="true">
 			<ImageView
 				android:id="@+id/btnBack"
@@ -28,205 +797,22 @@
 				android:padding="10dp"
 				android:src="@drawable/icon_arrow"
 				android:scaleType="fitCenter"
-				app:tint="?attr/colorOnSurface" />
+				app:tint="@color/lumina_text_primary" />
 		</FrameLayout>
-		<TextView
-			android:id="@+id/txtTitle"
-			android:layout_width="wrap_content"
-			android:layout_height="wrap_content"
-			android:text="Settings"
-			android:textSize="22sp"
-			android:textStyle="bold"
-			android:layout_marginStart="12dp" />
 	</LinearLayout>
-	<ScrollView
-		android:id="@+id/scrollSettings"
-		android:layout_width="match_parent"
-		android:layout_height="match_parent"
-		android:scrollbars="none">
-		<LinearLayout
-			android:id="@+id/linear13"
-			android:layout_width="match_parent"
-			android:layout_height="wrap_content"
-			android:paddingBottom="24dp"
-			android:orientation="vertical"
-			android:paddingHorizontal="10dp">
-			<TextView
-				android:id="@+id/txtAudioOptHeader"
-				android:layout_width="wrap_content"
-				android:layout_height="wrap_content"
-				android:layout_marginTop="8dp"
-				android:layout_marginBottom="8dp"
-				android:text="AUDIO OPTIMIZATION"
-				android:textSize="10sp"
-				android:textStyle="bold"
-				android:layout_marginStart="12dp"
-				android:letterSpacing="0.08" />
-			<FrameLayout
-				android:id="@+id/cardAudioOptimization"
-				android:layout_width="match_parent"
-				android:layout_height="wrap_content"
-				android:layout_marginBottom="28dp"
-				android:background="@drawable/bg_glass_card">
-				<LinearLayout
-					android:id="@+id/linearAudioOpt"
-					android:layout_width="match_parent"
-					android:layout_height="wrap_content"
-					android:padding="8dp"
-					android:orientation="vertical">
-					<LinearLayout
-						android:id="@+id/btnSlowedSong"
-						android:layout_width="match_parent"
-						android:layout_height="wrap_content"
-						android:padding="12dp"
-						android:background="?attr/selectableItemBackground"
-						android:gravity="center_vertical"
-						android:orientation="horizontal"
-						android:focusable="true">
-						<ImageView
-							android:id="@+id/imgSlowedIcon"
-							android:layout_width="24dp"
-							android:layout_height="24dp"
-							android:src="@drawable/icon_slow_motion"
-							android:scaleType="fitCenter"
-							android:layout_marginEnd="16dp"
-							app:tint="?attr/colorOnSurface" />
-						<TextView
-							android:id="@+id/txtSlowedSong"
-							android:layout_width="0dp"
-							android:layout_height="wrap_content"
-							android:text="Slowed Song"
-							android:textSize="15sp"
-							android:textStyle="bold"
-							android:layout_weight="1" />
-						<com.google.android.material.materialswitch.MaterialSwitch
-							android:id="@+id/switchSlowedSong"
-							android:layout_width="wrap_content"
-							android:layout_height="wrap_content"
-							android:textSize="12sp" />
-					</LinearLayout>
-				</LinearLayout>
-			</FrameLayout>
-			<TextView
-				android:id="@+id/textview16"
-				android:layout_width="wrap_content"
-				android:layout_height="wrap_content"
-				android:layout_marginTop="8dp"
-				android:layout_marginBottom="8dp"
-				android:text="ABOUT &amp; SUPPORT"
-				android:textSize="10sp"
-				android:textStyle="bold"
-				android:layout_marginStart="12dp"
-				android:letterSpacing="0.08" />
-			<FrameLayout
-				android:id="@+id/cardAbout"
-				android:layout_width="match_parent"
-				android:layout_height="wrap_content"
-				android:layout_marginBottom="28dp"
-				android:background="@drawable/bg_glass_card">
-				<LinearLayout
-					android:id="@+id/linear17"
-					android:layout_width="match_parent"
-					android:layout_height="wrap_content"
-					android:padding="8dp"
-					android:orientation="vertical">
-					<LinearLayout
-						android:id="@+id/btnPrivacyPolicy"
-						android:layout_width="match_parent"
-						android:layout_height="wrap_content"
-						android:padding="12dp"
-						android:background="?attr/selectableItemBackground"
-						android:gravity="center_vertical"
-						android:orientation="horizontal"
-						android:focusable="true">
-						<ImageView
-							android:id="@+id/imageview17"
-							android:layout_width="24dp"
-							android:layout_height="24dp"
-							android:src="@drawable/icon_private"
-							android:scaleType="fitCenter"
-							android:layout_marginEnd="16dp"
-							app:tint="?attr/colorOnSurface" />
-						<TextView
-							android:id="@+id/textview17"
-							android:layout_width="0dp"
-							android:layout_height="wrap_content"
-							android:text="Privacy Policy"
-							android:textSize="15sp"
-							android:textStyle="bold"
-							android:layout_weight="1" />
-						<ImageView
-							android:id="@+id/imageview18"
-							android:layout_width="20dp"
-							android:layout_height="20dp"
-							android:src="@drawable/icon_arrow2"
-							android:scaleType="fitCenter"
-							app:tint="?attr/colorOnSurfaceVariant" />
-					</LinearLayout>
-					<View
-						android:id="@+id/view18"
-						android:layout_width="match_parent"
-						android:layout_height="1dp"
-						android:background="?attr/colorOutline"
-						android:layout_marginHorizontal="12dp" />
-					<LinearLayout
-						android:id="@+id/btnContact"
-						android:layout_width="match_parent"
-						android:layout_height="wrap_content"
-						android:padding="12dp"
-						android:background="?attr/selectableItemBackground"
-						android:gravity="center_vertical"
-						android:orientation="horizontal"
-						android:focusable="true">
-						<ImageView
-							android:id="@+id/imageview19"
-							android:layout_width="24dp"
-							android:layout_height="24dp"
-							android:src="@drawable/icon_email"
-							android:scaleType="fitCenter"
-							android:layout_marginEnd="16dp"
-							app:tint="?attr/colorOnSurface" />
-						<TextView
-							android:id="@+id/textview18"
-							android:layout_width="0dp"
-							android:layout_height="wrap_content"
-							android:text="Contact"
-							android:textSize="15sp"
-							android:textStyle="bold"
-							android:layout_weight="1" />
-						<ImageView
-							android:id="@+id/imageview20"
-							android:layout_width="20dp"
-							android:layout_height="20dp"
-							android:src="@drawable/icon_arrow2"
-							android:scaleType="fitCenter"
-							app:tint="?attr/colorOnSurfaceVariant" />
-					</LinearLayout>
-				</LinearLayout>
-			</FrameLayout>
-			<FrameLayout
-				android:id="@+id/btnCheckUpdates"
-				android:layout_width="match_parent"
-				android:layout_height="wrap_content"
-				android:background="@drawable/bg_glass_button_primary"
-				android:focusable="true">
-				<LinearLayout
-					android:id="@+id/linear2"
-					android:layout_width="match_parent"
-					android:layout_height="wrap_content"
-					android:padding="16dp"
-					android:gravity="center_horizontal|center_vertical"
-					android:orientation="horizontal">
-					<TextView
-						android:id="@+id/txtCheckUpdates"
-						android:layout_width="wrap_content"
-						android:layout_height="wrap_content"
-						android:gravity="center_horizontal|center_vertical"
-						android:text="Check for Updates"
-						android:textSize="15sp"
-						android:textStyle="bold" />
-				</LinearLayout>
-			</FrameLayout>
-		</LinearLayout>
-	</ScrollView>
-</LinearLayout>
+	<TextView
+		android:id="@+id/txtLargeTitle"
+		android:layout_width="wrap_content"
+		android:layout_height="wrap_content"
+		android:text="Settings"
+		android:textSize="30sp"
+		android:singleLine="true"
+		android:clickable="false"
+		android:layout_gravity="top|start"
+		android:alpha="0"
+		android:ellipsize="end"
+		android:focusable="false"
+		android:includeFontPadding="false"
+		android:letterSpacing="-0.02"
+		android:maxLines="1" />
+</FrameLayout>
