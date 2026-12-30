@@ -61,35 +61,49 @@ Play local audio files from your device, organize custom playlists, and remove u
 
 ## Screenshots
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="25%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/Nox1.png" width="200" alt="Screenshot 1" />
-      </td>
-      <td align="center" width="25%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/Nox2.png" width="200" alt="Screenshot 2" />
-      </td>
-      <td align="center" width="25%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/Nox3.png" width="200" alt="Screenshot 3" />
-      </td>
-      <td align="center" width="25%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/Nox4.png" width="200" alt="Screenshot 4" />
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="25%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/Nox5.png" width="200" alt="Screenshot 5" />
-      </td>
-      <td align="center" width="25%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/Nox6.png" width="200" alt="Screenshot 6" />
-      </td>
-      <td align="center" width="25%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/Nox7.png" width="200" alt="Screenshot 7" />
-      </td>
-      <td align="center" width="25%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/Nox8.png" width="200" alt="Screenshot 8" />
-      </td>
-    </tr>
-  </table>
-</div>
+<table width="100%" cellpadding="0" cellspacing="0">
+  <tr>
+    <td width="25%" valign="top">
+      <a href="https://github.com/Hance-PDv/Nox_sound/blob/main/Screenshot/Nox1.png">
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/Nox1.png" width="100%" alt="Screenshot 1" />
+      </a>
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://github.com/Hance-PDv/Nox_sound/blob/main/Screenshot/Nox2.png">
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/Nox2.png" width="100%" alt="Screenshot 2" />
+      </a>
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://github.com/Hance-PDv/Nox_sound/blob/main/Screenshot/Nox3.png">
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/Nox3.png" width="100%" alt="Screenshot 3" />
+      </a>
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://github.com/Hance-PDv/Nox_sound/blob/main/Screenshot/Nox4.png">
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/Nox4.png" width="100%" alt="Screenshot 4" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="25%" valign="top">
+      <a href="https://github.com/Hance-PDv/Nox_sound/blob/main/Screenshot/Nox5.png">
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/Nox5.png" width="100%" alt="Screenshot 5" />
+      </a>
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://github.com/Hance-PDv/Nox_sound/blob/main/Screenshot/Nox6.png">
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/Nox6.png" width="100%" alt="Screenshot 6" />
+      </a>
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://github.com/Hance-PDv/Nox_sound/blob/main/Screenshot/Nox7.png">
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/Nox7.png" width="100%" alt="Screenshot 7" />
+      </a>
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://github.com/Hance-PDv/Nox_sound/blob/main/Screenshot/Nox8.png">
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/Nox8.png" width="100%" alt="Screenshot 8" />
+      </a>
+    </td>
+  </tr>
+</table>
