@@ -64,54 +64,31 @@ Play local audio files from your device, organize custom playlists, and remove u
 <div align="center">
   <table>
     <tr>
-      <td align="center" width="33.33%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/01NoxSound.png" width="220" alt="Home" />
-        <br />
-        <b><sub>Home</sub></b>
+      <td align="center" width="25%">
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/Nox1.png" width="200" alt="Screenshot 1" />
       </td>
-      <td align="center" width="33.33%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/02NoxSound.png" width="220" alt="Nox player" />
-        <br />
-        <b><sub>Nox player</sub></b>
+      <td align="center" width="25%">
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/Nox2.png" width="200" alt="Screenshot 2" />
       </td>
-      <td align="center" width="33.33%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/03NoxSound.png" width="220" alt="Apple player" />
-        <br />
-        <b><sub>Apple player</sub></b>
+      <td align="center" width="25%">
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/Nox3.png" width="200" alt="Screenshot 3" />
+      </td>
+      <td align="center" width="25%">
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/Nox4.png" width="200" alt="Screenshot 4" />
       </td>
     </tr>
     <tr>
-      <td align="center" width="33.33%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/04NoxSound.png" width="220" alt="Lyrics" />
-        <br />
-        <b><sub>Lyrics</sub></b>
+      <td align="center" width="25%">
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/Nox5.png" width="200" alt="Screenshot 5" />
       </td>
-      <td align="center" width="33.33%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/05NoxSound.png" width="220" alt="Library" />
-        <br />
-        <b><sub>Library</sub></b>
+      <td align="center" width="25%">
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/Nox6.png" width="200" alt="Screenshot 6" />
       </td>
-      <td align="center" width="33.33%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/06NoxSound.png" width="220" alt="Search" />
-        <br />
-        <b><sub>Search</sub></b>
+      <td align="center" width="25%">
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/Nox7.png" width="200" alt="Screenshot 7" />
       </td>
-    </tr>
-    <tr>
-      <td align="center" width="33.33%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/07NoxSound.png" width="220" alt="Download" />
-        <br />
-        <b><sub>Download</sub></b>
-      </td>
-      <td align="center" width="33.33%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/08NoxSound.png" width="220" alt="Setting" />
-        <br />
-        <b><sub>Setting</sub></b>
-      </td>
-      <td align="center" width="33.33%">
-        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/09NoxSound.png" width="220" alt="Sign in" />
-        <br />
-        <b><sub>Sign in</sub></b>
+      <td align="center" width="25%">
+        <img src="https://raw.githubusercontent.com/Hance-PDv/Nox_sound/refs/heads/main/Screenshot/Nox8.png" width="200" alt="Screenshot 8" />
       </td>
     </tr>
   </table>
