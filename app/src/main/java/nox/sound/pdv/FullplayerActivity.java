@@ -75,7 +75,6 @@ public class FullplayerActivity extends AppCompatActivity {
 		getWindow().setStatusBarColor(android.graphics.Color.TRANSPARENT);
 		getWindow().setNavigationBarColor(android.graphics.Color.TRANSPARENT);
 		
-		// إلغاء الطبقة التلقائية التي يضيفها النظام لحماية التباين (Scrim Tint) في Android 10+
 		if (android.os.Build.VERSION.SDK_INT >= android.os.Build.VERSION_CODES.Q) {
 			getWindow().setStatusBarContrastEnforced(false);
 			getWindow().setNavigationBarContrastEnforced(false);
@@ -492,4 +491,4 @@ public class FullplayerActivity extends AppCompatActivity {
 		
 	}
 	
-}
+}
